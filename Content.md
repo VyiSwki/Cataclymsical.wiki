@@ -19,6 +19,16 @@ _**Unique Items and armory**_
 
 _**Materials**_
 
+Verdant Shard
+
+Elemental Shard
+
+Floret Element
+
+Solar Element
+
+Lunar Element
+
 _**Elemental Magic**_
 
 ![feral_tablet](https://github.com/user-attachments/assets/56558756-ab74-4506-9693-3a4d8c7916b9) [Wands and Tablets](https://github.com/Swkiee/Cataclymsical/wiki/Wands-and-Tablets)
