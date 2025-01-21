@@ -1,1 +1,0 @@
-Floret Claymore deals poison damage and can swing at multiple targets
