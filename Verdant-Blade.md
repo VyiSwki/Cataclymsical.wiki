@@ -1,0 +1,1 @@
+Verdant Blade is a exclusive drop form the Verdant Sentinel. Each attack deals a lot of knockback. It can also hit multiple enemies 
