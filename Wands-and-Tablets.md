@@ -19,9 +19,11 @@ Uses: Solar Tablets
 
 ***
 
-Tablets
+Tablets and Imbuing Forage
 
-Tablets are used to give wands different attacks. Each Tablet has a class.
+Tablets are used to give wands different attacks. Each Tablet has a class. Tablets can be Found in rare structures or dropped by mobs and bosses. Using a Imbuing Forage the player can enchant tablets to give them a class. The classes are random. There is a rare chance the players tablet turns chaotic
+
+![testwda wd a](https://github.com/user-attachments/assets/0f10f4f2-88d2-4824-9947-0282f76bd161)
 
 None: Tablets that have no enchant.
 
