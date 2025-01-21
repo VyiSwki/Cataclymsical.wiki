@@ -1,4 +1,4 @@
-* **Special Blocks**
+1. **Special Blocks**
 
 Items and armory
 Elemental Magic
