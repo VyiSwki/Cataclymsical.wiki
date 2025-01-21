@@ -7,7 +7,7 @@ _**Special Blocks**_
 
 ![cosmic_crafter_side](https://github.com/user-attachments/assets/ba164a50-b7c9-4ff4-ac6c-f6ed1ae9560c) [Cosmic Crafter](https://github.com/Swkiee/Cataclymsical/wiki/Cosmic-Crafter)
 
-Unique Items and armory
+`_**Unique Items and armory**_`
 
 ![astral_blade](https://github.com/user-attachments/assets/7ce3323f-7717-4660-88bd-3a4861684444) [Astral Blade](https://github.com/Swkiee/Cataclymsical/wiki/Astral-Blade)
 
