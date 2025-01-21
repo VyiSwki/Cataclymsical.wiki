@@ -1,6 +1,7 @@
 **Special Blocks**
 
-Occult Alter
+![pasted](https://github.com/user-attachments/assets/df1d66d9-2785-4c3a-a93c-cc554d748472) [Occult Alter](https://github.com/Swkiee/Cataclymsical/wiki/Occult-Alter)
+
 
 ![verdant_crusher_side](https://github.com/user-attachments/assets/d07461d0-e958-41fd-9635-f6b93ba8f740) [Verdant Crusher](https://github.com/Swkiee/Cataclymsical/wiki/Verdant-Crusher)
 
