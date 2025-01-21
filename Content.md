@@ -1,4 +1,5 @@
 * **Special Blocks**
+
 Items and armory
 Elemental Magic
 Mobs and Bosses
