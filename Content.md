@@ -7,6 +7,8 @@ _**Blocks**_
 
 ![cosmic_crafter_side](https://github.com/user-attachments/assets/ba164a50-b7c9-4ff4-ac6c-f6ed1ae9560c) [Cosmic Crafter](https://github.com/Swkiee/Cataclymsical/wiki/Cosmic-Crafter)
 
+![astral_ore](https://github.com/user-attachments/assets/940dbc48-45cb-46f2-8efc-1c7cba437215) Astral Ore
+
 _**Unique Items and armory**_
 
 ![Elemental Weapons](https://github.com/user-attachments/assets/f9bc3f1d-8e80-4b4b-bacc-3361c09aa947) [Elemental Weapons](https://github.com/Swkiee/Cataclymsical/wiki/Elemental-Weapons)
