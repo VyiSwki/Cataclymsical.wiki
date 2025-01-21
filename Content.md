@@ -11,7 +11,7 @@ Unique Items and armory
 
 ![astral_blade](https://github.com/user-attachments/assets/7ce3323f-7717-4660-88bd-3a4861684444) [Astral Blade](https://github.com/Swkiee/Cataclymsical/wiki/Astral-Blade)
 
-[Floret Claymore](https://github.com/Swkiee/Cataclymsical/wiki/Floret-Claymore)
+![floret_claymore](https://github.com/user-attachments/assets/ad5f1242-e29b-4267-8dbc-d276af9e0737) [Floret Claymore](https://github.com/Swkiee/Cataclymsical/wiki/Floret-Claymore)
 
 ![morningstar](https://github.com/user-attachments/assets/f9bc3f1d-8e80-4b4b-bacc-3361c09aa947) [Morning Star](https://github.com/Swkiee/Cataclymsical/wiki/Morning-Star)
 
