@@ -13,7 +13,7 @@ Unique Items and armory
 
 ![floret_claymore](https://github.com/user-attachments/assets/ad5f1242-e29b-4267-8dbc-d276af9e0737) [Floret Claymore](https://github.com/Swkiee/Cataclymsical/wiki/Floret-Claymore)
 
-![verdant_blade](https://github.com/user-attachments/assets/11bffaa6-bf28-4c22-a33f-4ab3f02aa557) Verdant Blade
+![verdant_blade](https://github.com/user-attachments/assets/11bffaa6-bf28-4c22-a33f-4ab3f02aa557) [Verdant Blade](https://github.com/Swkiee/Cataclymsical/wiki/Verdant-Blade)
 
 ![morningstar](https://github.com/user-attachments/assets/f9bc3f1d-8e80-4b4b-bacc-3361c09aa947) [Morning Star](https://github.com/Swkiee/Cataclymsical/wiki/Morning-Star)
 
