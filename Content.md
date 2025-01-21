@@ -20,7 +20,14 @@ _**Unique Items and armory**_
 
 _**Elemental Magic**_
 
+Wands
+
+Tablets
+
+Imbue Forage
+
 
 Mobs and Bosses
 Structures
+World Generation
 General Changes
