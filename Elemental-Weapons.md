@@ -1,0 +1,1 @@
+Elemental Weapons are unique tools that have special abilities. They are alternatives to the basic swords. These Weapons can not be enchanted, but can be repaired.
