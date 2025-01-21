@@ -1,3 +1,3 @@
-Astral Ore can be found high inside asteroids. Mining it will give astral chunks. These chunks are used to craft ![astral_ingot](https://github.com/user-attachments/assets/e39ea523-1a98-4cf7-a7c8-231efc2ac754)[Astral Ingots](https://github.com/Swkiee/Cataclymsical/wiki/Astral-Ingot) made with Star dust and Umbra alloy
+Astral Ore can be found high inside asteroids. Mining it will give astral chunks. These chunks are used to craft [Astral Ingots](https://github.com/Swkiee/Cataclymsical/wiki/Astral-Ingot) made with Star dust and Umbra alloy
 
 Astral Blade, Each hit on a mob has a 40% chance to deal extra damage and knockback. Sneaking and right clicking or use, shoots the player in the air dealing damage and knockback to near by mobs.
