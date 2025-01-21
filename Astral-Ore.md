@@ -1,0 +1,1 @@
+Astral Ore can be found high inside asteroids. Mining it will give astral chunks. These chunks are used to craft Astral Ingots made with Star dust and Umbra alloy
