@@ -35,4 +35,7 @@ Passive: Does something to heal, help the player or give debuffs to mobs.
 
 Each Class has a chaotic variant. These Tablets can not be imbued. Chaotic Tablets are much stronger and deal more damage, have a longer range or summon more mobs to defend the player. At the cost of the players hearts. The stronger the attack, the more damage the player takes. 
 
+![image](https://github.com/user-attachments/assets/270f783c-45ab-43b2-8743-22e64e41e4a9)
+
+
 
