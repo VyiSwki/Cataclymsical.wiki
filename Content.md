@@ -2,10 +2,7 @@
 
 Occult Alter
 
-![verdant_crusher_side](https://github.com/user-attachments/assets/d07461d0-e958-41fd-9635-f6b93ba8f740) Verdant Crusher
-
-
-
+![verdant_crusher_side](https://github.com/user-attachments/assets/d07461d0-e958-41fd-9635-f6b93ba8f740) [Verdant Crusher](https://github.com/Swkiee/Cataclymsical/wiki/Verdant-Crusher)
 
 
 Items and armory
