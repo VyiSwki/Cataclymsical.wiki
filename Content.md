@@ -9,7 +9,8 @@
 
 Unique Items and armory
 
-Astral Blade
+![astral_blade](https://github.com/user-attachments/assets/7ce3323f-7717-4660-88bd-3a4861684444) [Astral Blade](https://github.com/Swkiee/Cataclymsical/wiki/Astral-Blade)
+
 
 Elemental Magic
 Mobs and Bosses
