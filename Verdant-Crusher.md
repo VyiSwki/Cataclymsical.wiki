@@ -16,3 +16,5 @@ polished_feralplast
 
 feral_roots
 
+![Verdant_Crusher](https://github.com/user-attachments/assets/04055be7-b014-4a20-a414-805b47431746)
+
