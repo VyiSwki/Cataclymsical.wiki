@@ -20,15 +20,23 @@ _**Unique Items and armory**_
 
 _**Materials**_
 
-Verdant Shard
+![verdant_shard](https://github.com/user-attachments/assets/cf94896b-4e3e-4a09-a7a3-8996e61aa200) Verdant Shard
 
-Elemental Shard
+![elemental_shard](https://github.com/user-attachments/assets/3125b320-0007-4d57-8830-af013e6d2125) Elemental Shard
 
-Floret Element
+![floret_element](https://github.com/user-attachments/assets/fe53b8ab-d84c-44d3-bf64-4fd36254bf94) Floret Element
 
-Solar Element
+![solar_element](https://github.com/user-attachments/assets/b7565c26-55d5-4170-a06c-b9b5b888d059) Solar Element
 
-Lunar Element
+![lunar_element](https://github.com/user-attachments/assets/d8ba546c-d784-4b41-bc5e-5e4bb190bbe5) Lunar Element
+
+![umbra_alloy](https://github.com/user-attachments/assets/07c3f40d-4885-4dc8-8008-1727ceda569f) Umbra
+
+![astral_ingot](https://github.com/user-attachments/assets/e39ea523-1a98-4cf7-a7c8-231efc2ac754) Astral Ingot
+
+![star_dust](https://github.com/user-attachments/assets/44bae34d-e484-445f-ad3a-31520cecbe76) Star Dust
+
+
 
 _**Elemental Magic**_
 
