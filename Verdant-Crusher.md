@@ -1,10 +1,18 @@
 Verdant Crusher can be crafted or be found in the Verdant dungeon. It is used to turn Feral blocks/items into xp.
 
 Blocks/Items that can be crushed:
+
 floret_element
+
 floret_ore
+
 floret_block
+
 feralplast
+
 feralplast_brick
+
 polished_feralplast
+
 feral_roots
+
