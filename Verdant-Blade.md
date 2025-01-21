@@ -1,1 +1,1 @@
-Verdant Blade is a exclusive drop form the Verdant Sentinel. Each attack deals a lot of knockback. It can also hit multiple enemies 
+Verdant Blade is a exclusive drop form the Verdant Sentinel. Each attack deals a lot of knockback. It also has a slash that hits multiple mobs at a time.
