@@ -1,19 +1,6 @@
-> **Special Blocks**
-
-test
-***
-test1
+# Special Blocks
 Items and armory
-***
-
 Elemental Magic
-***
-
 Mobs and Bosses
-***
-
 Structures
-***
-
 General Changes
-***
