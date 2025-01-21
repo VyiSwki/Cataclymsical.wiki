@@ -1,3 +1,18 @@
-test1
+Special Blocks
+test
 ***
-test2
+test1
+Items and armory
+***
+
+Elemental Magic
+***
+
+Mobs and Bosses
+***
+
+Structures
+***
+
+General Changes
+***
