@@ -1,0 +1,1 @@
+Astral Blade can be crafted out of Asteroid and Astral Ingots
