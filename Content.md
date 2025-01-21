@@ -1,4 +1,4 @@
-**Special Blocks**
+_**Special Blocks**_
 
 ![pasted](https://github.com/user-attachments/assets/df1d66d9-2785-4c3a-a93c-cc554d748472) [Occult Alter](https://github.com/Swkiee/Cataclymsical/wiki/Occult-Alter)
 
@@ -18,7 +18,9 @@ Unique Items and armory
 ![morningstar](https://github.com/user-attachments/assets/f9bc3f1d-8e80-4b4b-bacc-3361c09aa947) [Morning Star](https://github.com/Swkiee/Cataclymsical/wiki/Morning-Star)
 
 
-Elemental Magic
+_**Elemental Magic**_
+
+
 Mobs and Bosses
 Structures
 General Changes
