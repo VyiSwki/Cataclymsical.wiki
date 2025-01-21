@@ -4,7 +4,7 @@ _**Cataclymsical wiki!**_ (still in dev)
 This Addon aims to add a fun and **hard challenge to Minecraft**. Some mobs and bosses are intended 
 to be hard and might even feel unfair at sometimes. Enjoy and have fun!
 
-
+[Content](https://github.com/Swkiee/Cataclymsical/wiki/Content)
 
 This Addon is unfinished, if you have any bug reports please tell me in the [Discord](https://discord.gg/Fc8gnss23A)
 
