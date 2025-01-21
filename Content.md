@@ -17,6 +17,7 @@ _**Unique Items and armory**_
 
 ![morningstar](https://github.com/user-attachments/assets/f9bc3f1d-8e80-4b4b-bacc-3361c09aa947) [Morning Star](https://github.com/Swkiee/Cataclymsical/wiki/Morning-Star)
 
+_**Materials**_
 
 _**Elemental Magic**_
 
