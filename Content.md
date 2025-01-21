@@ -20,11 +20,7 @@ _**Unique Items and armory**_
 
 _**Elemental Magic**_
 
-Wands
-
-Tablets
-
-Imbue Forage
+Wands and Tablets
 
 
 Mobs and Bosses
