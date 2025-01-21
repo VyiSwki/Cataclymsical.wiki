@@ -24,6 +24,8 @@ _**Elemental Magic**_
 
 _**Mobs and Bosses**_
 
+[Verdant Sentinel](https://github.com/Swkiee/Cataclymsical/wiki/Verdant-Sentinel)
+
 _**Structures**_
 
 _**World Generation**_
