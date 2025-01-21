@@ -6,3 +6,4 @@ to be hard and might even feel unfair at sometimes. Enjoy and have fun!
 
 
 
+![shards](https://github.com/user-attachments/assets/405846c7-e0ef-42cd-8fe1-91c8cc85dc1a)
