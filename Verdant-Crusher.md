@@ -2,11 +2,11 @@ Verdant Crusher can be crafted or be found in the Verdant dungeon. It is used to
 
 Blocks/Items that can be crushed:
 
-1. floret_element
+* floret_element
 
-1. floret_ore
+* floret_ore
 
-1. 1. floret_block
+floret_block
 
 feralplast
 
