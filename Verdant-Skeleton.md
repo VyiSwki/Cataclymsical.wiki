@@ -3,5 +3,8 @@ Verdant Skeletons are slow but have heavy swords that deal lots of damage. Verda
 
 The weakest Type of Verdant Skeleton, and the most common. They drop nothing but xp
 
+![verdant_skeleton](https://github.com/user-attachments/assets/c7a0f5a1-5062-41ac-9f52-48a27a763902)
 
 The strongest type of Verdant Skeleton, The brute. They hold shields that can be broken with a axe or spamming enough to break it. They have a rare chance to drop [Verdant Shards](https://github.com/Swkiee/Cataclymsical/wiki/Verdant-Shard).
+
+![verdant_skeleton1](https://github.com/user-attachments/assets/5e9332a8-fa22-4a83-ac4b-ec4d718ca84e)
