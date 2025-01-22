@@ -45,7 +45,7 @@ _**Mobs**_
 
 [Stone Golem](https://github.com/Swkiee/Cataclymsical/wiki/Stone-Golem)
 
-Starling
+[Starling](https://github.com/Swkiee/Cataclymsical/wiki/Starling)
 
 Astro Jelly
 
