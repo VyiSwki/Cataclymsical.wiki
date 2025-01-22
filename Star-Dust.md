@@ -1,0 +1,1 @@
+Star Dust is mainly used to make Astral Ingots. It can be duped using Astral Chunk and Glowstone Dust
