@@ -41,11 +41,24 @@ _**Elemental Magic**_
 
 ![feral_tablet](https://github.com/user-attachments/assets/56558756-ab74-4506-9693-3a4d8c7916b9) [Wands and Tablets](https://github.com/Swkiee/Cataclymsical/wiki/Wands-and-Tablets)
 
-_**Mobs and Bosses**_
+_**Mobs**_
+
+Stone Golem
+
+Starling
+
+Astro Jelly
+
+FeralBloom
 
 [Verdant Skeleton](https://github.com/Swkiee/Cataclymsical/wiki/Verdant-Skeleton)
 
+
+_**Bosses**_
+
 [Verdant Sentinel](https://github.com/Swkiee/Cataclymsical/wiki/Verdant-Sentinel)
+
+Solar Tribunal
 
 _**Structures**_
 
