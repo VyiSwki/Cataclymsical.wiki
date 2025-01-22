@@ -1,0 +1,1 @@
+Asteroids spawn high in the sky. They are they only way to get Astral Ingots.
