@@ -1,4 +1,4 @@
-Verdant Skeletons are slow but have heavy swords that deal lots of damage. Verdant Skeleton mainly spawn in the Verdant Dungeon. They have a rare chance to spawn underground in groups.
+Verdant Skeletons are slow but have heavy swords that deal lots of damage. Verdant Skeleton mainly spawn in the[ Verdant Dungeon](https://github.com/Swkiee/Cataclymsical/wiki/Verdant-Dungeon). They have a rare chance to spawn underground in groups.
 
 
 The weakest Type of Verdant Skeleton, and the most common. They drop nothing but xp
