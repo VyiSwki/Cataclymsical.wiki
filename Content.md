@@ -50,6 +50,18 @@ _**Mobs and Bosses**_
 
 _**Structures**_
 
+Asteroid
+
+Stone Dungeon
+
+Verdant Dungeon 
+
 _**World Generation**_
 
+Gneiss Patches
+
 _**General Changes**_
+
+Recipes
+
+Ore Generation 
