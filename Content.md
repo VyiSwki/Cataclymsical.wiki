@@ -43,7 +43,7 @@ _**Elemental Magic**_
 
 _**Mobs**_
 
-Stone Golem
+[Stone Golem](https://github.com/Swkiee/Cataclymsical/wiki/Stone-Golem)
 
 Starling
 
