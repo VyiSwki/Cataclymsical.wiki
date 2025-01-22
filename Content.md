@@ -17,15 +17,15 @@ _**Unique Items and armory**_
 
 _**Materials**_
 
-![verdant_shard](https://github.com/user-attachments/assets/cf94896b-4e3e-4a09-a7a3-8996e61aa200) [Verdant Shard](https://github.com/Swkiee/Cataclymsical/wiki/Verdant-Shard)
-
-![elemental_shard](https://github.com/user-attachments/assets/3125b320-0007-4d57-8830-af013e6d2125) [Elemental Shard](https://github.com/Swkiee/Cataclymsical/wiki/Elemental-Shard)
-
 ![floret_element](https://github.com/user-attachments/assets/fe53b8ab-d84c-44d3-bf64-4fd36254bf94) [Floret Element](https://github.com/Swkiee/Cataclymsical/wiki/Floret-Element)
 
 ![solar_element](https://github.com/user-attachments/assets/b7565c26-55d5-4170-a06c-b9b5b888d059) [Solar Element](https://github.com/Swkiee/Cataclymsical/wiki/Solar-Element)
 
-![lunar_element](https://github.com/user-attachments/assets/d8ba546c-d784-4b41-bc5e-5e4bb190bbe5) Lunar Element
+![lunar_element](https://github.com/user-attachments/assets/d8ba546c-d784-4b41-bc5e-5e4bb190bbe5) [Lunar Element](https://github.com/Swkiee/Cataclymsical/wiki/Lunar-Element)
+
+![verdant_shard](https://github.com/user-attachments/assets/cf94896b-4e3e-4a09-a7a3-8996e61aa200) [Verdant Shard](https://github.com/Swkiee/Cataclymsical/wiki/Verdant-Shard)
+
+![elemental_shard](https://github.com/user-attachments/assets/3125b320-0007-4d57-8830-af013e6d2125) [Elemental Shard](https://github.com/Swkiee/Cataclymsical/wiki/Elemental-Shard)
 
 ![umbra_alloy](https://github.com/user-attachments/assets/07c3f40d-4885-4dc8-8008-1727ceda569f) [Umbra Alloy](https://github.com/Swkiee/Cataclymsical/wiki/Umbra-Alloy)
 
