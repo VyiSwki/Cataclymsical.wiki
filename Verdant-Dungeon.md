@@ -2,8 +2,10 @@ Verdant Dungeon is made up of a new mud like stone called Gneiss and a new myste
 
 Verdant Dungeon is for mid-late game with a new Boss, the Verdant Sentinel
 
-![image](https://github.com/user-attachments/assets/8176a4e4-70bc-4d93-8cc2-508c7d4343f8)
+![image](https://github.com/user-attachments/assets/99d2d8b0-74e9-420e-95a8-e79d25e76cdb)
 
 In every Verdant Dungeon there is a Door in the middle of the dungeon. The Verdant Key can be crafted or be a rare drop from Feralblooms. Open The Door to fight the Verdant Sentinel
 
-https://r2.mcpedl.com/submissions/241182/images/cataclysmical-142-rework-update_10.png
+![image](https://github.com/user-attachments/assets/a0af972f-bf8e-4b59-839c-fcd2ab940d47)
+
+![image](https://github.com/user-attachments/assets/fc985c87-a510-4eff-9661-c740ea5d395e)
