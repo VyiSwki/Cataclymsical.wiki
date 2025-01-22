@@ -1,0 +1,3 @@
+A mysterious material that is used to make Astral ingots and other useful items. Can only be found in dungeons.
+
+![image](https://github.com/user-attachments/assets/2ff26eff-0f44-4694-8a66-7621d71bbdf2)
