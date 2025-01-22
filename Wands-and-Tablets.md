@@ -23,7 +23,7 @@ Every wand has a basic shooter attack without a tablet. To use a tablet, simply 
 
 **Tablets and Imbuing Forage**
 
-Tablets are used to give wands different outputs. Tablets can be Found in rare structures or dropped by mobs and bosses. Using a Imbuing Forage the player can imbue/change output types on tablets. The output types are random. There is a rare chance the players tablet turns chaotic
+Tablets are used to give wands different outputs. They can be Found in rare structures or dropped by mobs and bosses. Using a Imbuing Forage, the player can imbue/change output types on tablet, The output types are random. There is a rare chance the players tablet turns chaotic
 
 ![imbu](https://github.com/user-attachments/assets/18157451-31e0-48ac-9728-bd76fdc4b784)
 
