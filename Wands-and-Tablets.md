@@ -2,7 +2,7 @@ Wands is the most simple way to control and use elemental magic. They are simple
 
 **Floret Wand**
 
-**Base Projectile Damage:** 5-8
+**Base Projectile Damage:** 5-8 Poison damage
 
 **Uses:** Feral Tablets
 
@@ -10,7 +10,7 @@ Wands is the most simple way to control and use elemental magic. They are simple
 
 Solar Wand
 
-**Base Projectile Damage:** 8-10
+**Base Projectile Damage:** 8-10 Fire damage
 
 **Uses:** Solar Tablets
 
