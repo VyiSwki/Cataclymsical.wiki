@@ -27,7 +27,7 @@ _**Materials**_
 
 ![lunar_element](https://github.com/user-attachments/assets/d8ba546c-d784-4b41-bc5e-5e4bb190bbe5) Lunar Element
 
-![umbra_alloy](https://github.com/user-attachments/assets/07c3f40d-4885-4dc8-8008-1727ceda569f) [Umbra](https://github.com/Swkiee/Cataclymsical/wiki/Umbra-Alloy)
+![umbra_alloy](https://github.com/user-attachments/assets/07c3f40d-4885-4dc8-8008-1727ceda569f) [Umbra Alloy](https://github.com/Swkiee/Cataclymsical/wiki/Umbra-Alloy)
 
 ![astral_ingot](https://github.com/user-attachments/assets/e39ea523-1a98-4cf7-a7c8-231efc2ac754) [Astral Ingot](https://github.com/Swkiee/Cataclymsical/wiki/Astral-Ingot)
 
