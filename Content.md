@@ -33,7 +33,9 @@ _**Materials**_
 
 ![star_dust](https://github.com/user-attachments/assets/44bae34d-e484-445f-ad3a-31520cecbe76) [Star Dust](https://github.com/Swkiee/Cataclymsical/wiki/Star-Dust/_edit)
 
+![shard_of_calamity](https://github.com/user-attachments/assets/0198a15c-3a65-4a74-a285-1c26fb6d3cb8) Shard of Calamity
 
+![shard_of_cataclysm](https://github.com/user-attachments/assets/ff8fa612-c771-4080-9345-60e3a32e2e7f) Shard of Cataclysm
 
 _**Elemental Magic**_
 
