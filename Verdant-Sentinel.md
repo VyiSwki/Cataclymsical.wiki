@@ -1,4 +1,6 @@
-Verdant Sentinel is the first boss in the addon, and can be found in the Verdant Dungeon. To fight This boss you must open the verdant door with a key. Every attack can disable the players shield so watch out! When The Sentinel is low he will go in to a exhausted phase. during this time the Sentinel is stunned, allowing the player to deal lots of damage.
+Verdant Sentinel is the first boss in the addon, and can be found in the Verdant Dungeon. To fight This boss you must open the verdant door with a key. 
+
+Every attack can disable the players shield so watch out! When The Sentinel is low he will go in to a exhausted phase. during this time the Sentinel is stunned, allowing the player to deal lots of damage.
 
 Health: 450
 
