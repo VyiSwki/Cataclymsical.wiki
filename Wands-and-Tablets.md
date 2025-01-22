@@ -6,7 +6,7 @@ Wands is the most simple way to control and use elemental magic. They are simple
 
 **Uses:** Feral Tablets
 
-![wand1](https://github.com/user-attachments/assets/95ebad75-aecb-4280-8d19-0115f5fca8f8)
+![image](https://github.com/user-attachments/assets/e36cd4ae-15d5-4a6b-aac9-69b067967148)
 
 Solar Wand
 
@@ -14,7 +14,7 @@ Solar Wand
 
 **Uses:** Solar Tablets
 
-![tessa wd](https://github.com/user-attachments/assets/c46c0c48-76f7-4936-a8a1-382c9b04bad3)
+![image](https://github.com/user-attachments/assets/d8750a7f-4ec3-4ddf-b948-82a98faa98be)
 
 
 ***
