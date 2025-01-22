@@ -53,7 +53,7 @@ _**Structures**_
 
 ![stone](https://github.com/user-attachments/assets/f2165ae2-13df-4d5a-8511-9572f7f38ec9) [Stone Dungeon](https://github.com/Swkiee/Cataclymsical/wiki/Stone-Dungeon)
 
-Verdant Dungeon
+![gneiss_brick](https://github.com/user-attachments/assets/4eb484b9-dfaa-4a5d-a7f2-7ff58fa89ce1) [Verdant Dungeon](https://github.com/Swkiee/Cataclymsical/wiki/Verdant-Dungeon)
 
 _**World Generation**_
 
