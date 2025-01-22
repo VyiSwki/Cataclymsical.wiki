@@ -34,7 +34,7 @@ _**Materials**_
 
 ![astral_ingot](https://github.com/user-attachments/assets/e39ea523-1a98-4cf7-a7c8-231efc2ac754) [Astral Ingot](https://github.com/Swkiee/Cataclymsical/wiki/Astral-Ingot)
 
-![star_dust](https://github.com/user-attachments/assets/44bae34d-e484-445f-ad3a-31520cecbe76) Star Dust
+![star_dust](https://github.com/user-attachments/assets/44bae34d-e484-445f-ad3a-31520cecbe76) [Star Dust](https://github.com/Swkiee/Cataclymsical/wiki/Star-Dust/_edit)
 
 
 
