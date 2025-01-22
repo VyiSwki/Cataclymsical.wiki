@@ -53,7 +53,7 @@ _**Structures**_
 
 ![stone](https://github.com/user-attachments/assets/f2165ae2-13df-4d5a-8511-9572f7f38ec9) [Stone Dungeon](https://github.com/Swkiee/Cataclymsical/wiki/Stone-Dungeon)
 
-Verdant Dungeon 
+Verdant Dungeon
 
 _**World Generation**_
 
