@@ -20,7 +20,7 @@ _**Unique Items and armory**_
 
 _**Materials**_
 
-![verdant_shard](https://github.com/user-attachments/assets/cf94896b-4e3e-4a09-a7a3-8996e61aa200) Verdant Shard
+![verdant_shard](https://github.com/user-attachments/assets/cf94896b-4e3e-4a09-a7a3-8996e61aa200) [Verdant Shard](https://github.com/Swkiee/Cataclymsical/wiki/Verdant-Shard)
 
 ![elemental_shard](https://github.com/user-attachments/assets/3125b320-0007-4d57-8830-af013e6d2125) Elemental Shard
 
