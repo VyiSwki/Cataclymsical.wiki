@@ -13,10 +13,7 @@ _**Unique Items and armory**_
 
 ![Elemental Weapons](https://github.com/user-attachments/assets/f9bc3f1d-8e80-4b4b-bacc-3361c09aa947) [Elemental Weapons](https://github.com/Swkiee/Cataclymsical/wiki/Elemental-Weapons)
 
-![astral_blade](https://github.com/user-attachments/assets/7ce3323f-7717-4660-88bd-3a4861684444) [Astral Blade](https://github.com/Swkiee/Cataclymsical/wiki/Astral-Blade)
-
 ![verdant_blade](https://github.com/user-attachments/assets/11bffaa6-bf28-4c22-a33f-4ab3f02aa557) [Verdant Blade](https://github.com/Swkiee/Cataclymsical/wiki/Verdant-Blade)
-
 
 _**Materials**_
 
