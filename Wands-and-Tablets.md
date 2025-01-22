@@ -1,6 +1,6 @@
 Wands are the most simple way to control and use elemental magic. They are simple but can be modified using tablets to change the wands output type. Each wand has their own tablets. Every wand has a basic shooter attack without a tablet. To use a tablet, simply sneak and use/right click.
 
-**Floret Wand** deals Poison damage
+**Floret Wand**
 
 **Base Projectile Damage:** 5-8
 
@@ -8,7 +8,7 @@ Wands are the most simple way to control and use elemental magic. They are simpl
 
 ![image](https://github.com/user-attachments/assets/e36cd4ae-15d5-4a6b-aac9-69b067967148)
 
-Solar Wand deals Fire damage
+**Solar Wand**
 
 **Base Projectile Damage:** 8-10
 
