@@ -49,7 +49,7 @@ _**Mobs and Bosses**_
 
 _**Structures**_
 
-Asteroid
+[Asteroid](https://github.com/Swkiee/Cataclymsical/wiki/Asteroid)
 
 Stone Dungeon
 
