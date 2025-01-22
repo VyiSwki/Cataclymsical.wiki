@@ -1,0 +1,1 @@
+These fairy like mobs live high in the sky near asteroids. Feeding them Amethyst shards they will turn into 1-5 Star Dust. 
