@@ -1,16 +1,16 @@
 Wands is the most simple way to control and use elemental magic. They are simple but can be modified using tablets to change your attack. Each wand has their tablets. Each wand has a basic shooter attack. Each tablet does something different with their own classes.
 
-**Floret Wand**
+**Floret Wand** deals Poison damage
 
-**Base Projectile Damage:** 5-8 Poison damage
+**Base Projectile Damage:** 5-8
 
 **Uses:** Feral Tablets
 
 ![image](https://github.com/user-attachments/assets/e36cd4ae-15d5-4a6b-aac9-69b067967148)
 
-Solar Wand
+Solar Wand deals Fire damage
 
-**Base Projectile Damage:** 8-10 Fire damage
+**Base Projectile Damage:** 8-10
 
 **Uses:** Solar Tablets
 
