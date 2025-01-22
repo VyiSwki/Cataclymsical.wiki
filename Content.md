@@ -51,7 +51,7 @@ _**Structures**_
 
 ![asteroid](https://github.com/user-attachments/assets/d6151276-8720-4b9c-b62f-94c5c0eb1ea4) [Asteroid](https://github.com/Swkiee/Cataclymsical/wiki/Asteroid)
 
-Stone Dungeon
+![stone](https://github.com/user-attachments/assets/f2165ae2-13df-4d5a-8511-9572f7f38ec9) [Stone Dungeon](https://github.com/Swkiee/Cataclymsical/wiki/Stone-Dungeon)
 
 Verdant Dungeon 
 
