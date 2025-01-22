@@ -1,4 +1,4 @@
-Astral Ore can be found high inside asteroids. Mining it will give astral chunks. These chunks are used to craft [Astral Ingots](https://github.com/Swkiee/Cataclymsical/wiki/Astral-Ingot) made with Star dust and [Umbra alloy](https://github.com/Swkiee/Cataclymsical/wiki/Umbra-Alloy)
+Astral Ore can be found high inside asteroids. Mining it will give astral chunks. These chunks are used to craft [Astral Ingots](https://github.com/Swkiee/Cataclymsical/wiki/Astral-Ingot) made with [Star dust](https://github.com/Swkiee/Cataclymsical/wiki/Star-Dust) and [Umbra alloy](https://github.com/Swkiee/Cataclymsical/wiki/Umbra-Alloy)
 
 ![image](https://github.com/user-attachments/assets/114e968d-f607-47ee-9f76-71a7cb9405d3)
 
