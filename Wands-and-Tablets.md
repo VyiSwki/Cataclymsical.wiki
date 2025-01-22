@@ -1,4 +1,4 @@
-Wands is the most simple way to control and use elemental magic. They are simple but can be modified using tablets to change your attack. Each wand has their tablets. Each wand has a basic shooter attack. Each tablet does something different with their own classes.
+Wands is the most simple way to control and use elemental magic. They are simple but can be modified using tablets to change the wands output type. Each wand has their own tablets. Every wand has a basic shooter attack without a tablet. To use a tablet, simply sneak and use/right click.
 
 **Floret Wand** deals Poison damage
 
@@ -21,7 +21,7 @@ Solar Wand deals Fire damage
 
 **Tablets and Imbuing Forage**
 
-Tablets are used to give wands different attacks. Each Tablet has a class. Tablets can be Found in rare structures or dropped by mobs and bosses. Using a Imbuing Forage the player can enchant tablets to give them a class. The classes are random. There is a rare chance the players tablet turns chaotic
+Tablets are used to give wands different outputs. Tablets can be Found in rare structures or dropped by mobs and bosses. Using a Imbuing Forage the player can imbue/change output types on tablets. The output types are random. There is a rare chance the players tablet turns chaotic
 
 ![imbu](https://github.com/user-attachments/assets/18157451-31e0-48ac-9728-bd76fdc4b784)
 
@@ -35,7 +35,7 @@ Tablets are used to give wands different attacks. Each Tablet has a class. Table
 
 **Passive:** Does something to heal, help the player or give debuffs to mobs.
 
-Each Class has a chaotic variant. These Tablets can not be imbued. Chaotic Tablets are much stronger and deal more damage, have a longer range or summon more mobs to defend the player. At the cost of the players hearts. The stronger the attack, the more damage the player takes. 
+Each output has a chaotic variant. These Tablets can not be imbued. Chaotic Tablets are much stronger and deal more damage, have a longer range or summon more mobs to defend the player. At the cost of the players hearts. The stronger the attack, the more damage the player takes. 
 
 ![image](https://github.com/user-attachments/assets/270f783c-45ab-43b2-8743-22e64e41e4a9)
 
