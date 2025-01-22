@@ -1,4 +1,6 @@
-Wands are the most simple way to control and use elemental magic. They are simple but can be modified using tablets to change the wands output type. Each wand has their own tablets. Every wand has a basic shooter attack without a tablet. To use a tablet, simply sneak and use/right click.
+Wands are the most simple way to control and use elemental magic. They are simple but can be modified using tablets to change the wands output type.
+
+Every wand has a basic shooter attack without a tablet. To use a tablet, simply sneak and use/right click.
 
 **Floret Wand**
 
