@@ -24,7 +24,7 @@ _**Materials**_
 
 ![elemental_shard](https://github.com/user-attachments/assets/3125b320-0007-4d57-8830-af013e6d2125) Elemental Shard
 
-![floret_element](https://github.com/user-attachments/assets/fe53b8ab-d84c-44d3-bf64-4fd36254bf94) Floret Element
+![floret_element](https://github.com/user-attachments/assets/fe53b8ab-d84c-44d3-bf64-4fd36254bf94) [Floret Element](https://github.com/Swkiee/Cataclymsical/wiki/Floret-Element)
 
 ![solar_element](https://github.com/user-attachments/assets/b7565c26-55d5-4170-a06c-b9b5b888d059) Solar Element
 
