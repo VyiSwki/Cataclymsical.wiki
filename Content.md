@@ -44,6 +44,8 @@ _**Elemental Magic**_
 
 _**Mobs and Bosses**_
 
+Verdant Skeleton
+
 [Verdant Sentinel](https://github.com/Swkiee/Cataclymsical/wiki/Verdant-Sentinel)
 
 _**Structures**_
