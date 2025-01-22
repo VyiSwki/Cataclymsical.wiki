@@ -23,7 +23,7 @@ _**Materials**_
 
 ![floret_element](https://github.com/user-attachments/assets/fe53b8ab-d84c-44d3-bf64-4fd36254bf94) [Floret Element](https://github.com/Swkiee/Cataclymsical/wiki/Floret-Element)
 
-![solar_element](https://github.com/user-attachments/assets/b7565c26-55d5-4170-a06c-b9b5b888d059) Solar Element
+![solar_element](https://github.com/user-attachments/assets/b7565c26-55d5-4170-a06c-b9b5b888d059) [Solar Element](https://github.com/Swkiee/Cataclymsical/wiki/Solar-Element)
 
 ![lunar_element](https://github.com/user-attachments/assets/d8ba546c-d784-4b41-bc5e-5e4bb190bbe5) Lunar Element
 
