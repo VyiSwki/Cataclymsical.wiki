@@ -1,0 +1,3 @@
+FeralBloom is ,made up of a mysterious Feral Mass. They Lays dormant and disguises it's self as a beautiful flower. When a player gets to close they will emerge out of the ground. They can spray poisonous gas and can summon Feral pillars from the ground. 
+
+They have a rare chance to drop Feralplast, a imbued Conjure Feral Core or a Verdant key.
