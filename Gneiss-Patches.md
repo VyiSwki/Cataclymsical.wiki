@@ -1,3 +1,5 @@
 Gneiss Patches spawn rarely underground. They have a chance to have Gneiss Pillars the that Floret ore. Gneiss can be also found in the Verdant Dungeon. 
 
+![image](https://github.com/user-attachments/assets/27d1aff8-5416-4dcd-8851-578faa607c4c)
+
 Gneiss can made in to various different blocks like bricks, grates and cut gneiss.
