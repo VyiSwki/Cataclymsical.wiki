@@ -4,7 +4,7 @@ Verdant Dungeon is for mid-late game with a new Boss, the [Verdant Sentinel](htt
 
 ![image](https://github.com/user-attachments/assets/99d2d8b0-74e9-420e-95a8-e79d25e76cdb)
 
-In every Verdant Dungeon there is a Door in the middle of the dungeon. The Verdant Key can be crafted or be a rare drop from Feralblooms. Open The Door to fight the [Verdant Sentinel](https://github.com/Swkiee/Cataclymsical/wiki/Verdant-Sentinel)
+In every Verdant Dungeon there is a Door in the middle of the dungeon. The [Verdant Key](https://github.com/Swkiee/Cataclymsical/wiki/Verdant-Key) can be crafted or be a rare drop from Feralblooms. Open The Door to fight the [Verdant Sentinel](https://github.com/Swkiee/Cataclymsical/wiki/Verdant-Sentinel)
 
 ![image](https://github.com/user-attachments/assets/a0af972f-bf8e-4b59-839c-fcd2ab940d47)
 
