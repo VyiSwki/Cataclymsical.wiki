@@ -76,6 +76,6 @@ _**World Generation**_
 
 _**General Changes**_
 
-Recipes
+Recipes WIP
 
-Ore Generation
+Ore Generation WIP
