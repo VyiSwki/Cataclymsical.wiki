@@ -6,7 +6,7 @@ Verdant Dungeon is for mid-late game with a new Boss, the [Verdant Sentinel](htt
 
 ![image](https://github.com/user-attachments/assets/e1b01709-182e-4b42-8fae-45a2280706c7)
 
-In every Verdant Dungeon there is a Door in the middle of the dungeon. Use the [Verdant Key] to open it.(https://github.com/Swkiee/Cataclymsical/wiki/Verdant-Key).
+In every Verdant Dungeon there is a Door in the middle of the dungeon. Use the [Verdant Key](https://github.com/Swkiee/Cataclymsical/wiki/Verdant-Key). to open it.
 
 ![image](https://github.com/user-attachments/assets/a0af972f-bf8e-4b59-839c-fcd2ab940d47)
 
