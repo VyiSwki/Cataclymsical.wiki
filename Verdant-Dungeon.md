@@ -10,5 +10,4 @@ In every Verdant Dungeon there is a Door in the middle of the dungeon. Use the [
 
 ![cataclysmical-142-rework-update_10](https://github.com/user-attachments/assets/e97f4379-ad91-4b34-9e9e-bbe19aa5c863)
 
-
 ![image](https://github.com/user-attachments/assets/fc985c87-a510-4eff-9661-o740ea5d395e)
