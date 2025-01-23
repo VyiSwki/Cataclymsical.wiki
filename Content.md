@@ -80,4 +80,4 @@ _**General Changes**_
 
 Recipes
 
-Ore Generation 
+Ore Generation
