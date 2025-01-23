@@ -45,16 +45,15 @@ _**Elemental Magic**_
 
 _**Mobs**_
 
-[Stone Golem](https://github.com/Swkiee/Cataclymsical/wiki/Stone-Golem)
+![stone_golem](https://github.com/user-attachments/assets/57149617-fbfa-47e0-8604-1ccb02db1331) [Stone Golem](https://github.com/Swkiee/Cataclymsical/wiki/Stone-Golem)
 
-[Starling](https://github.com/Swkiee/Cataclymsical/wiki/Starling)
+![starling](https://github.com/user-attachments/assets/df7cc0c0-4466-4f63-92e7-6f03f7f6c2dd) [Starling](https://github.com/Swkiee/Cataclymsical/wiki/Starling)
 
-[Astro Jelly](https://github.com/Swkiee/Cataclymsical/wiki/Astro-Jelly)
+![astro_jelly](https://github.com/user-attachments/assets/2246e819-2481-4b11-badc-1738979ab1fe) [Astro Jelly](https://github.com/Swkiee/Cataclymsical/wiki/Astro-Jelly)
 
-[FeralBloom](https://github.com/Swkiee/Cataclymsical/wiki/FeralBloom)
+![feralbloom](https://github.com/user-attachments/assets/187e9f06-d95b-4fec-a9e7-998fdc28556d) [FeralBloom](https://github.com/Swkiee/Cataclymsical/wiki/FeralBloom)
 
-[Verdant Skeleton](https://github.com/Swkiee/Cataclymsical/wiki/Verdant-Skeleton)
-
+![112e12](https://github.com/user-attachments/assets/6949cc8a-4de5-4b10-9752-c1f5617caea5) [Verdant Skeleton](https://github.com/Swkiee/Cataclymsical/wiki/Verdant-Skeleton)
 
 _**Bosses**_
 
