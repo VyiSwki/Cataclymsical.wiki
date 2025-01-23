@@ -17,8 +17,6 @@ _**Unique Items**_
 
 ![verdant_key](https://github.com/user-attachments/assets/308d8d75-bbda-444f-907b-6bbddd231367) [Verdant Key](https://github.com/Swkiee/Cataclymsical/wiki/Verdant-Key)
 
-Solar Orb
-
 _**Materials**_
 
 ![floret_element](https://github.com/user-attachments/assets/fe53b8ab-d84c-44d3-bf64-4fd36254bf94) [Floret Element](https://github.com/Swkiee/Cataclymsical/wiki/Floret-Element)
