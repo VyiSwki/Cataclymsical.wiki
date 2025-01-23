@@ -49,7 +49,7 @@ _**Mobs**_
 
 [Starling](https://github.com/Swkiee/Cataclymsical/wiki/Starling)
 
-Astro Jelly
+[Astro Jelly](https://github.com/Swkiee/Cataclymsical/wiki/Astro-Jelly)
 
 [FeralBloom](https://github.com/Swkiee/Cataclymsical/wiki/FeralBloom)
 
