@@ -53,7 +53,7 @@ _**Mobs**_
 
 Astro Jelly
 
-FeralBloom
+[FeralBloom](https://github.com/Swkiee/Cataclymsical/wiki/FeralBloom)
 
 [Verdant Skeleton](https://github.com/Swkiee/Cataclymsical/wiki/Verdant-Skeleton)
 
