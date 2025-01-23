@@ -1,4 +1,4 @@
-Verdant Key is used to open the locked door in the Verdant Dungeon. The key can be crafted or can be dropped rarely by the FeralBloom. 
+Verdant Key is used to open the locked door in the [Verdant Dungeon](https://github.com/Swkiee/Cataclymsical/wiki/Verdant-Dungeon). The key can be crafted or can be dropped rarely by the FeralBloom. 
 
 The key can also be crushed using the Verdant Crusher
 
