@@ -3,7 +3,7 @@ Elemental Weapons are unique tools that have special abilities. They are alterna
 _**These Weapons can not be enchanted, but can be repaired.**_
 
 
-Floret Claymore, deals poison damage. Each attack has a slash that hits multiple mobs at a time
+Floret Claymore, deals poison damage. Each attack has a slash that hits multiple mobs at a time.
 
 ![image](https://github.com/user-attachments/assets/7efc1ce6-8220-4984-954f-b0b36c3d58fa)
 
