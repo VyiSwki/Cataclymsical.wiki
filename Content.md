@@ -74,7 +74,7 @@ _**Structures**_
 
 _**World Generation**_
 
-[Gneiss Patches](https://github.com/Swkiee/Cataclymsical/wiki/Gneiss-Patches)
+![gneiss](https://github.com/user-attachments/assets/9068b972-bdcf-4940-ad37-d4da0a31e71a) [Gneiss Patches](https://github.com/Swkiee/Cataclymsical/wiki/Gneiss-Patches)
 
 _**General Changes**_
 
