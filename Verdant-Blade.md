@@ -1,4 +1,4 @@
-Verdant Blade is a exclusive drop form the Verdant Sentinel. Each attack deals a lot of knockback.
+Verdant Blade is a exclusive drop form the [Verdant Sentinel](https://github.com/Swkiee/Cataclymsical/wiki/Verdant-Sentinel). Each attack deals a lot of knockback.
 
 Verdant Blade also has a slash that hits multiple mobs at a time.
 
