@@ -1,4 +1,4 @@
-Astral Ore can be found high inside asteroids. Mining it will give astral chunks. These chunks are used to craft [Astral Ingots](https://github.com/Swkiee/Cataclymsical/wiki/Astral-Ingot) made with [Star dust](https://github.com/Swkiee/Cataclymsical/wiki/Star-Dust) and [Umbra alloy](https://github.com/Swkiee/Cataclymsical/wiki/Umbra-Alloy)
+Astral Ore can be found high inside [Asteroids](https://github.com/Swkiee/Cataclymsical/wiki/Asteroid). Mining it will give astral chunks. These chunks are used to craft [Astral Ingots](https://github.com/Swkiee/Cataclymsical/wiki/Astral-Ingot) made with [Star dust](https://github.com/Swkiee/Cataclymsical/wiki/Star-Dust) and [Umbra alloy](https://github.com/Swkiee/Cataclymsical/wiki/Umbra-Alloy)
 
 Stellar Amor is a alternative to iron and or diamond. It has low durability but gives the player Health Boost. Sneaking while not moving allows the player to do a super jump in the air. 
 
