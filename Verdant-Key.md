@@ -1,0 +1,1 @@
+Verdant Key is used to open the locked door in the Verdant Dungeon. The key can be crafted or can be dropped rarely by the FeralBloom.
