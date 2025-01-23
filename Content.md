@@ -15,6 +15,10 @@ _**Unique Items**_
 
 ![verdant_blade](https://github.com/user-attachments/assets/11bffaa6-bf28-4c22-a33f-4ab3f02aa557) [Verdant Blade](https://github.com/Swkiee/Cataclymsical/wiki/Verdant-Blade)
 
+Verdant Key
+
+Solar Orb
+
 _**Materials**_
 
 ![floret_element](https://github.com/user-attachments/assets/fe53b8ab-d84c-44d3-bf64-4fd36254bf94) [Floret Element](https://github.com/Swkiee/Cataclymsical/wiki/Floret-Element)
