@@ -69,6 +69,10 @@ _**Structures**_
 
 ![gneiss_brick](https://github.com/user-attachments/assets/4eb484b9-dfaa-4a5d-a7f2-7ff58fa89ce1) [Verdant Dungeon](https://github.com/Swkiee/Cataclymsical/wiki/Verdant-Dungeon)
 
+![grim_stone](https://github.com/user-attachments/assets/38f99d89-c9b5-4321-8c68-7c9a71211bb6) The Ruin
+
+![grim_stone_brick](https://github.com/user-attachments/assets/0c0d8f74-1ab5-40a6-b574-462e86035d5d) Chaos Dungeon
+
 _**World Generation**_
 
 ![gneiss](https://github.com/user-attachments/assets/9068b972-bdcf-4940-ad37-d4da0a31e71a) [Gneiss Patches](https://github.com/Swkiee/Cataclymsical/wiki/Gneiss-Patches)
