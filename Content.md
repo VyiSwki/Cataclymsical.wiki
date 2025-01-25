@@ -71,10 +71,6 @@ _**Structures**_
 
 ![chiseled_moltenflare](https://github.com/user-attachments/assets/ead54cd3-86eb-4803-be50-0ceb52ec31b7) Sanctuary
 
-![grim_stone](https://github.com/user-attachments/assets/38f99d89-c9b5-4321-8c68-7c9a71211bb6) Chaos Ruin
-
-![grim_stone_brick](https://github.com/user-attachments/assets/0c0d8f74-1ab5-40a6-b574-462e86035d5d) Chaos Dungeon
-
 _**World Generation**_
 
 ![gneiss](https://github.com/user-attachments/assets/9068b972-bdcf-4940-ad37-d4da0a31e71a) [Gneiss Patches](https://github.com/Swkiee/Cataclymsical/wiki/Gneiss-Patches)
