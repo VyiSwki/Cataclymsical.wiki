@@ -56,8 +56,7 @@ _**Mobs**_
 [Verdant Skeleton](https://github.com/Swkiee/Cataclymsical/wiki/Verdant-Skeleton)
 
 _**Bosses**_
-
-[Verdant Sentinel](https://github.com/Swkiee/Cataclymsical/wiki/Verdant-Sentinel)
+![pasted](https://github.com/user-attachments/assets/32705124-0cbc-4057-a91c-90da8987a09e) [Verdant Sentinel](https://github.com/Swkiee/Cataclymsical/wiki/Verdant-Sentinel)
 
 Solar Tribunal
 
