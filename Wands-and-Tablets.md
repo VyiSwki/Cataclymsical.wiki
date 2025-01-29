@@ -27,7 +27,7 @@ Tablets are used to give wands different outputs. They can be Found in rare stru
 
 Using a Imbuing Forage, the player can imbue/change output types on tablet, The output types are random. There is a rare chance the players tablet turns chaotic
 
-![imbu](https://github.com/user-attachments/assets/18157451-31e0-48ac-9728-bd76fdc4b784)
+![wadwdwa](https://github.com/user-attachments/assets/09a5ea89-2f33-405e-9e75-4fafc2b3eaf8)
 
 **None:** Tablets that have no enchant.
 
