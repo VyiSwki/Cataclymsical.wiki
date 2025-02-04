@@ -2,8 +2,7 @@ _**Blocks**_
 
 ![pasted](https://github.com/user-attachments/assets/df1d66d9-2785-4c3a-a93c-cc554d748472) [Occult Alter](https://github.com/Swkiee/Cataclymsical/wiki/Occult-Alter)
 
-
-![verdant_crusher_side](https://github.com/user-attachments/assets/d07461d0-e958-41fd-9635-f6b93ba8f740) [Verdant Crusher](https://github.com/Swkiee/Cataclymsical/wiki/Verdant-Crusher)
+![verdant_crusher_side](https://github.com/user-attachments/assets/426846a4-4e6f-4e1a-abb6-166bba0966a5)[Verdant Crusher](https://github.com/Swkiee/Cataclymsical/wiki/Verdant-Crusher)
 
 ![cosmic_crafter_side](https://github.com/user-attachments/assets/ba164a50-b7c9-4ff4-ac6c-f6ed1ae9560c) [Cosmic Crafter](https://github.com/Swkiee/Cataclymsical/wiki/Cosmic-Crafter)
 
