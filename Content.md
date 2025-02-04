@@ -27,8 +27,6 @@ _**Materials**_
 
 ![verdant_shard](https://github.com/user-attachments/assets/cf94896b-4e3e-4a09-a7a3-8996e61aa200) [Verdant Shard](https://github.com/Swkiee/Cataclymsical/wiki/Verdant-Shard)
 
-![elemental_shard](https://github.com/user-attachments/assets/3125b320-0007-4d57-8830-af013e6d2125) [Elemental Shard](https://github.com/Swkiee/Cataclymsical/wiki/Elemental-Shard)
-
 ![umbra_alloy](https://github.com/user-attachments/assets/07c3f40d-4885-4dc8-8008-1727ceda569f) [Umbra Alloy](https://github.com/Swkiee/Cataclymsical/wiki/Umbra-Alloy)
 
 ![astral_ingot](https://github.com/user-attachments/assets/e39ea523-1a98-4cf7-a7c8-231efc2ac754) [Astral Ingot](https://github.com/Swkiee/Cataclymsical/wiki/Astral-Ingot)
