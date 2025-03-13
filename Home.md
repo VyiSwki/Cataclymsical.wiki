@@ -1,4 +1,4 @@
-_**Cataclymsical wiki!**_
+_**Cataclymsical wiki! OUTDATED**_
 
 **Cataclysmical** is a large content add-on that adds various blocks, weapons, mobs and even bosses.
 This Addon aims to add a fun and **hard challenge to Minecraft**.
