@@ -26,11 +26,7 @@ _**Materials**_
 
 ![verdant_shard](https://github.com/user-attachments/assets/cf94896b-4e3e-4a09-a7a3-8996e61aa200) [Verdant Shard](https://github.com/Swkiee/Cataclymsical/wiki/Verdant-Shard)
 
-![umbra_alloy](https://github.com/user-attachments/assets/07c3f40d-4885-4dc8-8008-1727ceda569f) [Umbra Alloy](https://github.com/Swkiee/Cataclymsical/wiki/Umbra-Alloy)
-
 ![astral_ingot](https://github.com/user-attachments/assets/e39ea523-1a98-4cf7-a7c8-231efc2ac754) [Astral Ingot](https://github.com/Swkiee/Cataclymsical/wiki/Astral-Ingot)
-
-![star_dust](https://github.com/user-attachments/assets/44bae34d-e484-445f-ad3a-31520cecbe76) [Star Dust](https://github.com/Swkiee/Cataclymsical/wiki/Star-Dust)
 
 ![shard_of_calamity](https://github.com/user-attachments/assets/0198a15c-3a65-4a74-a285-1c26fb6d3cb8) [Shard of Calamity](https://github.com/Swkiee/Cataclymsical/wiki/Shard-of-Calamity)
 
@@ -39,6 +35,8 @@ _**Materials**_
 _**Elemental Magic**_
 
 ![feral_tablet](https://github.com/user-attachments/assets/56558756-ab74-4506-9693-3a4d8c7916b9) [Wands and Tablets](https://github.com/Swkiee/Cataclymsical/wiki/Wands-and-Tablets)
+
+Elemental Alter
 
 _**Mobs**_
 
