@@ -1,5 +1,6 @@
 **Elemental Alter**
 
-The Elemental Alter is used to make most of the important items and Elemental weapons
+The Elemental Alter is used to make most of the important items and Elemental weapons. Its crafted with Astral alloy and Asteroid blocks
 
-![wdaw](https://github.com/user-attachments/assets/c18fe200-a25b-4a1f-9f9f-8888293f388d)
+![awdawd](https://github.com/user-attachments/assets/ab3288c5-c9e5-4e0d-bcc6-a8dee9c23c03)
+
