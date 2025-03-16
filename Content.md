@@ -16,7 +16,7 @@
 
 ![verdant_key](https://github.com/user-attachments/assets/308d8d75-bbda-444f-907b-6bbddd231367) [Verdant Key](https://github.com/Swkiee/Cataclymsical/wiki/Verdant-Key)
 
-_**Materials**_
+# _**Materials**_
 
 ![floret_element](https://github.com/user-attachments/assets/fe53b8ab-d84c-44d3-bf64-4fd36254bf94) [Floret Element](https://github.com/Swkiee/Cataclymsical/wiki/Floret-Element)
 
@@ -32,13 +32,13 @@ _**Materials**_
 
 ![shard_of_cataclysm](https://github.com/user-attachments/assets/ff8fa612-c771-4080-9345-60e3a32e2e7f) [Shard of Cataclysm](https://github.com/Swkiee/Cataclymsical/wiki/Shard-of-Cataclysm)
 
-_**Elemental Magic**_
+# _**Elemental Magic**_
 
 ![feral_tablet](https://github.com/user-attachments/assets/56558756-ab74-4506-9693-3a4d8c7916b9) [Wands and Tablets](https://github.com/Swkiee/Cataclymsical/wiki/Wands-and-Tablets)
 
 Elemental Alter
 
-_**Mobs**_
+# _**Mobs**_
 
 [Stone Golem](https://github.com/Swkiee/Cataclymsical/wiki/Stone-Golem)
 
@@ -50,13 +50,13 @@ _**Mobs**_
 
 [Verdant Skeleton](https://github.com/Swkiee/Cataclymsical/wiki/Verdant-Skeleton)
 
-_**Bosses**_
+# _**Bosses**_
 
 [Verdant Sentinel](https://github.com/Swkiee/Cataclymsical/wiki/Verdant-Sentinel)
 
 Solar Tribunal
 
-_**Structures**_
+# _**Structures**_
 
 ![asteroid](https://github.com/user-attachments/assets/d6151276-8720-4b9c-b62f-94c5c0eb1ea4) [Asteroid](https://github.com/Swkiee/Cataclymsical/wiki/Asteroid)
 
@@ -66,11 +66,11 @@ _**Structures**_
 
 ![chiseled_moltenflare](https://github.com/user-attachments/assets/ead54cd3-86eb-4803-be50-0ceb52ec31b7) Sanctuary
 
-_**World Generation**_
+# _**World Generation**_
 
 ![gneiss](https://github.com/user-attachments/assets/9068b972-bdcf-4940-ad37-d4da0a31e71a) [Gneiss Patches](https://github.com/Swkiee/Cataclymsical/wiki/Gneiss-Patches)
 
-_**General Changes**_
+# _**General Changes**_
 
 Recipes
 
