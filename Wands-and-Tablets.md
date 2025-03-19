@@ -16,18 +16,7 @@ Every wand has a basic shooter attack without a tablet. To use a tablet, simply 
 
 **Uses:** Solar Tablets
 
-![image](https://github.com/user-attachments/assets/d8750a7f-4ec3-4ddf-b948-82a98faa98be)
-
-
-***
-
-**Tablets and Imbuing Forage**
-
 Tablets are used to give wands different outputs. They can be Found in rare structures or dropped by mobs and bosses. 
-
-Using a Imbuing Forage, the player can imbue/change output types on tablet, The output types are random. There is a rare chance the players tablet turns chaotic. To use the imbuing forage, place a bottle of enchanting, then place a tablet.
-
-![wdaw](https://github.com/user-attachments/assets/c18fe200-a25b-4a1f-9f9f-8888293f388d)
 
 Output types:
 
@@ -35,17 +24,7 @@ Output types:
 
 **Projectile:** Shoots a projectile different or modified from the base projectile.
 
-**Mob Summon:** Summons a mob or mobs to defend the player.
-
 **Conjure:** Summons items or pillars/shields to damage nearby mobs.
-
-**Passive:** Does something to heal, help the player or give debuffs to mobs.
-
-Each output has a chaotic variant. These Tablets can not be imbued. Chaotic Tablets are much stronger and deal more damage, have a longer range or summon more mobs to defend the player. At the cost of the players hearts.
-
-The stronger the attack, the more damage the player takes. 
-
-![image](https://github.com/user-attachments/assets/270f783c-45ab-43b2-8743-22e64e41e4a9)
 
 
 
