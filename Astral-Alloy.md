@@ -1,0 +1,3 @@
+Astral Alloy is made with [Umbra Alloy](https://github.com/Swkiee/Cataclymsical/wiki/Umbra-Alloy), [Star Dust](https://github.com/Swkiee/Cataclymsical/wiki/Star-Dust) and [Astral Chunk](https://github.com/Swkiee/Cataclymsical/wiki/Astral-Ore). It used to make [Astral tools](https://github.com/Swkiee/Cataclymsical/wiki/Astral-Ore) and [Stellar armor](https://github.com/Swkiee/Cataclymsical/wiki/Astral-Ore).
+
+![image](https://github.com/user-attachments/assets/0ac862ae-2d9f-4291-a5cc-35c889688164)
