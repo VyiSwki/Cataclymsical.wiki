@@ -4,10 +4,10 @@ To start Elemental crafting you will need the Elemental Alter. It is used to mak
 
 ![awdawd](https://github.com/user-attachments/assets/ab3288c5-c9e5-4e0d-bcc6-a8dee9c23c03)
 
-Alter Pedestals are also useless on their own. They are the main component to using the Elemental Alter. Placing a element or
+Alter Pedestals are also useless on their own. They are the main component to using the Elemental Alter. Placing a element or a Astral ingot will activate it.
 
 ![wdwdwd](https://github.com/user-attachments/assets/00cd304b-3ce7-4488-9575-b3268e3b375e)
 
-To use the Elemental Alter you need 4 Alter Pedestals, 2 blocks away on each side.
+To use the Elemental Alter and Alter Pedestals, the player needs 4 Alter Pedestals, 2 blocks away on each side and the Elemental alter in the middle.
 
 ![alter](https://github.com/user-attachments/assets/4ccc684e-9031-4b02-b0b5-39fcc92685b5)
