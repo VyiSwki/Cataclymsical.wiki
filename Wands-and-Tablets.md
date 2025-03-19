@@ -8,7 +8,6 @@ Every wand has a basic shooter attack without a tablet. To use a tablet, simply 
 
 **Uses:** Feral Tablets
 
-![image](https://github.com/user-attachments/assets/e36cd4ae-15d5-4a6b-aac9-69b067967148)
 
 **Solar Wand**
 
