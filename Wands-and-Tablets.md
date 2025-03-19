@@ -19,11 +19,13 @@ Tablets are used to give wands different outputs. They can be Found in rare stru
 
 Output types:
 
-**None:** Tablets that have no enchant.
+`**None:**        Tablets that have no enchant.`
 
-**Projectile:** Shoots a projectile different or modified from the base projectile.
+`**Projectile:**  Shoots a projectile different or modified from the base projectile.`
 
-**Conjure:** Summons items or pillars/shields to damage nearby mobs.
+`**Conjure:**     Conjures a spell on any mob in a near by radius.`
+
+`**Summon:**      Can summon mobs or pillars.`
 
 
 
