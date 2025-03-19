@@ -4,7 +4,7 @@ To start Elemental crafting you will need the Elemental Alter. It is used to mak
 
 ![awdawd](https://github.com/user-attachments/assets/ab3288c5-c9e5-4e0d-bcc6-a8dee9c23c03)
 
-Alter Pedestals are also useless on their own. They are the main component to using the Elemental Alter. Placing a element or a Astral alloy will activate it.
+Alter Pedestals are also useless on their own. They are the main component to using the Elemental Alter. Placing a element or a Astral alloy will activate it. crouch + right click or use to remove the element from the Pedestal.
 
 ![wdwdwd](https://github.com/user-attachments/assets/00cd304b-3ce7-4488-9575-b3268e3b375e)
 
