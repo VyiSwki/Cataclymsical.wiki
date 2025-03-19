@@ -21,3 +21,5 @@ To use the Elemental Alter and Alter Pedestals, the player needs 4 Alter Pedesta
 `Lunar sickle:   4 Lunar Element + Unknown`
 
 ![alter](https://github.com/user-attachments/assets/43fe7b6f-ef33-4e3e-afc8-6b340cc4fe1b)
+
+![dawd](https://github.com/user-attachments/assets/0fa3773f-ffc2-4d79-a196-893a9ab41216)
