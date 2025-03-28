@@ -1,6 +1,10 @@
 # _**Progression**_
 
-Progression
+Early Game
+
+Mid Game 
+
+End Game
 
 # _**Blocks**_
 
