@@ -3,8 +3,9 @@ Elemental Weapons are unique tools that have special abilities. They are alterna
 _**These Weapons can not be enchanted, but can be repaired.**_
 
 
-Floret Claymore, 
+![floret_hatchet](https://github.com/user-attachments/assets/4749f00a-354f-4062-81e3-15df58820851) Floret Hatchet.
+Deals poison damage. Each attack has a slash that hits multiple mobs at a time.
 
-deals poison damage. Each attack has a slash that hits multiple mobs at a time.
+Morning Star
 
-Morning Star, deals fire damage. If the player is not moving and is sneaking, a fire ring will appear around the player and attacks deal more damage and knockback.
+Deals fire damage. If the player is not moving and is sneaking, a fire ring will appear around the player and attacks deal more damage and knockback.
