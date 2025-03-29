@@ -4,6 +4,7 @@ _**These Weapons can not be enchanted, but can be repaired.**_
 
 
 ![floret_hatchet](https://github.com/user-attachments/assets/4749f00a-354f-4062-81e3-15df58820851) Floret Hatchet.
+
 Deals poison damage. Each attack has a slash that hits multiple mobs at a time.
 
 Morning Star
