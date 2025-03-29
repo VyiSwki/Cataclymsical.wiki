@@ -7,6 +7,6 @@ _**These Weapons can not be enchanted, but can be repaired.**_
 
 Deals poison damage. Each attack has a slash that hits multiple mobs at a time.
 
-Morning Star
+![morningstar](https://github.com/user-attachments/assets/ce6f4d97-e267-4a65-a81d-3f74abfa6595) **Morning Star**
 
 Deals fire damage. If the player is not moving and is sneaking, a fire ring will appear around the player and attacks deal more damage and knockback.
