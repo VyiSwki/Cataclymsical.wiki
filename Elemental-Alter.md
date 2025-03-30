@@ -14,7 +14,7 @@ To use the Elemental Alter and Alter Pedestals, the player needs 4 Alter Pedesta
 
 `Stellar Charm:  4 astral alloy + Charm`
 
-`Floret Hatchet: 4 Floret Element + Verdant Blade`
+`Floret Hatchet: 4 Floret Element + Verdant Sword`
 
 `Morning Star:   4 Solar Element + Netherite Sword`
 
