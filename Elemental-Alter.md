@@ -12,11 +12,11 @@ To use the Elemental Alter and Alter Pedestals, the player needs 4 Alter Pedesta
 
 **All Elemental Crafting Recipes:**
 
-`Stellar Charm:      4 ![astral_ingot](https://github.com/user-attachments/assets/ed8c4636-8cb9-4a8f-806b-ed704c28834d)Astral alloy + Charm`
+![stellar_charm](https://github.com/user-attachments/assets/09eb123c-83fc-4b2e-a374-d5fa9a2d7742) `Stellar Charm:      4 Astral alloy + Charm`
   
-`Floret Hatchet:     4 Floret Element + Verdant Sword`
+![floret_hatchet](https://github.com/user-attachments/assets/efd00a8c-4c94-4a6d-82b3-671ee1f84a5e) `Floret Hatchet:     4 Floret Element + Verdant Sword`
 
-`Morning Star:       4 Solar Element + Netherite Sword`
+![morningstar](https://github.com/user-attachments/assets/34dd2d86-f50c-4a36-8abc-4c7655afc8a3) `Morning Star:       4 Solar Element + Netherite Sword`
 
 ![stellar_helmet](https://github.com/user-attachments/assets/22d8cd05-d928-43c5-ba6f-e045c3e30589) `Stellar Helmet:      4 Astral alloy + Iron Helmet`
 
@@ -25,12 +25,5 @@ To use the Elemental Alter and Alter Pedestals, the player needs 4 Alter Pedesta
 ![stellar_leggings](https://github.com/user-attachments/assets/09d37157-9527-4b1e-bc84-4205c10318c7) `Stellar Leggings:    4 Astral alloy + Iron Leggings`
 
 ![stellar_boots](https://github.com/user-attachments/assets/5a24e892-e5de-460d-bcaf-e93e4e3162bd) `Stellar Boots:       4 astral alloy + Iron Boots`
-
-![floret_hatchet](https://github.com/user-attachments/assets/efd00a8c-4c94-4a6d-82b3-671ee1f84a5e)
-![morningstar](https://github.com/user-attachments/assets/34dd2d86-f50c-4a36-8abc-4c7655afc8a3)
-
-
-
-
 
 ![wdawdw](https://github.com/user-attachments/assets/cfb3485a-3198-4ff4-8b6a-39cef65d1136)
