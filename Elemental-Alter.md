@@ -11,12 +11,12 @@ Alter Pedestals are also useless on their own. They are the main component to us
 To use the Elemental Alter and Alter Pedestals, the player needs 4 Alter Pedestals, 2 blocks away on each side and the Elemental alter in the middle. To start, the player needs to activate the Alter by powering it with Experience Bottle. Each recipe is listed below.
 
 **All Elemental Crafting Recipes:**
-
-![stellar_charm](https://github.com/user-attachments/assets/09eb123c-83fc-4b2e-a374-d5fa9a2d7742) `Stellar Charm:      4 Astral alloy + Charm`
   
 ![floret_hatchet](https://github.com/user-attachments/assets/efd00a8c-4c94-4a6d-82b3-671ee1f84a5e) `Floret Hatchet:     4 Floret Element + Verdant Sword`
 
 ![morningstar](https://github.com/user-attachments/assets/34dd2d86-f50c-4a36-8abc-4c7655afc8a3) `Morning Star:       4 Solar Element + Netherite Sword`
+
+![stellar_charm](https://github.com/user-attachments/assets/09eb123c-83fc-4b2e-a374-d5fa9a2d7742) `Stellar Charm:      4 Astral alloy + Charm`
 
 ![stellar_helmet](https://github.com/user-attachments/assets/22d8cd05-d928-43c5-ba6f-e045c3e30589) `Stellar Helmet:      4 Astral alloy + Iron Helmet`
 
