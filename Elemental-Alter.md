@@ -20,7 +20,7 @@ To use the Elemental Alter and Alter Pedestals, the player needs 4 Alter Pedesta
 
 `Lunar sickle:       4 Lunar Element + Unknown`
 
-Stellar Helmet:      4 astral alloy + Iron Helmet
+![stellar_helmet](https://github.com/user-attachments/assets/22d8cd05-d928-43c5-ba6f-e045c3e30589)Stellar Helmet:      4 astral alloy + Iron Helmet
 
 `Stellar Chestplate:  4 astral alloy + Iron Chestplate`
 
