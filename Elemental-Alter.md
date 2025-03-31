@@ -12,13 +12,21 @@ To use the Elemental Alter and Alter Pedestals, the player needs 4 Alter Pedesta
 
 **All Elemental Crafting Recipes:**
 
-`Stellar Charm:  4 astral alloy + Charm`
+`Stellar Charm:      4 astral alloy + Charm`
+  
+`Floret Hatchet:     4 Floret Element + Verdant Sword`
 
-`Floret Hatchet: 4 Floret Element + Verdant Sword`
+`Morning Star:       4 Solar Element + Netherite Sword`
 
-`Morning Star:   4 Solar Element + Netherite Sword`
+`Lunar sickle:       4 Lunar Element + Unknown`
 
-`Lunar sickle:   4 Lunar Element + Unknown`
+Stellar Helmet:      4 astral alloy + Iron Helmet
+
+Stellar Chestplate:  4 astral alloy + Iron Chestplate
+
+Stellar Leggings:    4 astral alloy + Iron Leggings
+
+Stellar Boots:       4 astral alloy + Iron Boots
 
 
 ![wdawdw](https://github.com/user-attachments/assets/cfb3485a-3198-4ff4-8b6a-39cef65d1136)
