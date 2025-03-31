@@ -22,7 +22,7 @@ To use the Elemental Alter and Alter Pedestals, the player needs 4 Alter Pedesta
 
 ![stellar_chestplate](https://github.com/user-attachments/assets/8f4848a1-1553-4e04-a30b-107b606f4411) `Stellar Chestplate:  4 Astral alloy + Iron Chestplate`
 
-![stellar_leggings](https://github.com/user-attachments/assets/09d37157-9527-4b1e-bc84-4205c10318c7) `Stellar Leggings:    4 ![astral_ingot](https://github.com/user-attachments/assets/ed8c4636-8cb9-4a8f-806b-ed704c28834d)Astral alloy + Iron Leggings`
+![stellar_leggings](https://github.com/user-attachments/assets/09d37157-9527-4b1e-bc84-4205c10318c7) `Stellar Leggings:    4 Astral alloy + Iron Leggings`
 
 ![stellar_boots](https://github.com/user-attachments/assets/5a24e892-e5de-460d-bcaf-e93e4e3162bd) `Stellar Boots:       4 astral alloy + Iron Boots`
 
