@@ -12,7 +12,8 @@ To use the Elemental Alter and Alter Pedestals, the player needs 4 Alter Pedesta
 
 **All Elemental Crafting Recipes:**
  
-![floret_hatchet](https://github.com/user-attachments/assets/efd00a8c-4c94-4a6d-82b3-671ee1f84a5e) `Floret Hatchet:     4 Floret Element + Amethyst Wand`
+![floret_wand](https://github.com/user-attachments/assets/77748c9d-8785-4d83-8554-4926751cc7a3)
+ `Floret Hatchet:     4 Floret Element + Amethyst Wand`
 
 ![floret_hatchet](https://github.com/user-attachments/assets/efd00a8c-4c94-4a6d-82b3-671ee1f84a5e) `Floret Hatchet:     4 Floret Element + Verdant Sword`
 
@@ -29,7 +30,7 @@ To use the Elemental Alter and Alter Pedestals, the player needs 4 Alter Pedesta
 ![stellar_boots](https://github.com/user-attachments/assets/5a24e892-e5de-460d-bcaf-e93e4e3162bd) `Stellar Boots:       4 astral alloy + Iron Boots`
 
 
-![floret_wand](https://github.com/user-attachments/assets/77748c9d-8785-4d83-8554-4926751cc7a3)
+
 
 
 
