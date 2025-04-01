@@ -10,7 +10,7 @@ Alter Pedestals are also useless on their own. They are the main component to us
 
 To use the Elemental Alter and Alter Pedestals, the player needs 4 Alter Pedestals, 2 blocks away on each side and the Elemental alter in the middle. To start, the player needs to activate the Alter by powering it with Experience Bottle. Each recipe is listed below.
 
-**All Elemental Crafting Recipes:**
+**Crafting Recipes:**
  
 ![floret_wand](https://github.com/user-attachments/assets/77748c9d-8785-4d83-8554-4926751cc7a3)
  `Floret Wand: 4 Floret Element + Amethyst Wand`
