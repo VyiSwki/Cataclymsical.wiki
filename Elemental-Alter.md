@@ -23,6 +23,8 @@ To use the Elemental Alter and Alter Pedestals, the player needs 4 Alter Pedesta
 
 ![astral_jel](https://github.com/user-attachments/assets/226cbe37-ef2a-4177-aa68-be4dc9bf7f18) `Astral Jel: 4 astral alloy + Slime Ball`
 
+![astral_blade](https://github.com/user-attachments/assets/799a3054-8551-4f24-a3c4-c9522380dba1) `Astral Blade: 4 astral alloy + Iron Sword`
+
 ![stellar_helmet](https://github.com/user-attachments/assets/22d8cd05-d928-43c5-ba6f-e045c3e30589) `Stellar Helmet: 4 Astral alloy + Iron Helmet`
 
 ![stellar_chestplate](https://github.com/user-attachments/assets/8f4848a1-1553-4e04-a30b-107b606f4411) `Stellar Chestplate: 4 Astral alloy + Iron Chestplate`
