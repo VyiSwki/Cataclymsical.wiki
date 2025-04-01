@@ -19,7 +19,7 @@ To use the Elemental Alter and Alter Pedestals, the player needs 4 Alter Pedesta
 
 ![morningstar](https://github.com/user-attachments/assets/34dd2d86-f50c-4a36-8abc-4c7655afc8a3) `Morning Star: 4 Solar Element + Netherite Sword`
 
-![solar_wand](https://github.com/user-attachments/assets/cab5c670-afa5-47fa-ae81-84b122b7656c) `Blazing Wand: 4 Solar Element + Blazing Wand`
+![solar_wand](https://github.com/user-attachments/assets/cab5c670-afa5-47fa-ae81-84b122b7656c) `Solar Wand: 4 Solar Element + Blazing Wand`
 
 ![stellar_charm](https://github.com/user-attachments/assets/09eb123c-83fc-4b2e-a374-d5fa9a2d7742) `Stellar Charm: 4 Astral alloy + Charm`
 
