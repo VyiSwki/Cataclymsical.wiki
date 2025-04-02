@@ -1,11 +1,17 @@
 Verdant Crusher can be crafted with [Verdant Shards](https://github.com/Swkiee/Cataclymsical/wiki/Verdant-Shard) or be found in [Verdant dungeon](https://github.com/Swkiee/Cataclymsical/wiki/Verdant-Dungeon) vault chests. It is used to turn Feral blocks/items into xp.
 
 
-Items that can be crushed:
+**Items that can be crushed:**
 
-floret_element
-floret_block
-feralplast
+`Floret Element`
+
+`Floret Block`
+
+`Feralplast`
+
+`Polished Feralplast`
+
+`Feralplast Brick`
 
 
 ![waddw](https://github.com/user-attachments/assets/3947d817-a8b2-4d0d-95c1-7c27ec84092f)
