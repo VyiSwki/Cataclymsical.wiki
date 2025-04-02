@@ -18,7 +18,7 @@ End Game
 
 ![verdant_blade](https://github.com/user-attachments/assets/11bffaa6-bf28-4c22-a33f-4ab3f02aa557) [Verdant Blade](https://github.com/Swkiee/Cataclymsical/wiki/Verdant-Blade)
 
-![verdant_key](https://github.com/user-attachments/assets/308d8d75-bbda-444f-907b-6bbddd231367) [Verdant Key](https://github.com/Swkiee/Cataclymsical/wiki/Verdant-Key)
+![verdant_key](https://github.com/user-attachments/assets/308d8d75-bbda-444f-907b-6bbddd231367) [Verdant Keys](https://github.com/VyiSwki/Cataclymsical/wiki/Verdant-Keys)
 
 # _**Materials**_
 
