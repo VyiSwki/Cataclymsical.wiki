@@ -8,11 +8,7 @@ End Game
 
 # _**Blocks**_
 
-![pasted](https://github.com/user-attachments/assets/df1d66d9-2785-4c3a-a93c-cc554d748472) [Occult Alter](https://github.com/Swkiee/Cataclymsical/wiki/Occult-Alter)
-
 ![verdant_crusher_side](https://github.com/user-attachments/assets/426846a4-4e6f-4e1a-abb6-166bba0966a5) [Verdant Crusher](https://github.com/Swkiee/Cataclymsical/wiki/Verdant-Crusher)
-
-![cosmic_crafter_side](https://github.com/user-attachments/assets/ba164a50-b7c9-4ff4-ac6c-f6ed1ae9560c) [Cosmic Crafter](https://github.com/Swkiee/Cataclymsical/wiki/Cosmic-Crafter)
 
 ![astral_ore](https://github.com/user-attachments/assets/940dbc48-45cb-46f2-8efc-1c7cba437215) [Astral Ore](https://github.com/Swkiee/Cataclymsical/wiki/Astral-Ore)
 
@@ -62,17 +58,14 @@ End Game
 
 [Verdant Sentinel](https://github.com/Swkiee/Cataclymsical/wiki/Verdant-Sentinel)
 
-Solar Tribunal
 
 # _**Structures**_
 
 ![asteroid](https://github.com/user-attachments/assets/d6151276-8720-4b9c-b62f-94c5c0eb1ea4) [Asteroid](https://github.com/Swkiee/Cataclymsical/wiki/Asteroid)
 
-![stone](https://github.com/user-attachments/assets/f2165ae2-13df-4d5a-8511-9572f7f38ec9) [Stone Dungeon](https://github.com/Swkiee/Cataclymsical/wiki/Stone-Dungeon)
+![stone](https://github.com/user-attachments/assets/f2165ae2-13df-4d5a-8511-9572f7f38ec9) [Catacombs](https://github.com/Swkiee/Cataclymsical/wiki/Stone-Dungeon)
 
 ![gneiss_brick](https://github.com/user-attachments/assets/4eb484b9-dfaa-4a5d-a7f2-7ff58fa89ce1) [Verdant Dungeon](https://github.com/Swkiee/Cataclymsical/wiki/Verdant-Dungeon)
-
-![chiseled_moltenflare](https://github.com/user-attachments/assets/ead54cd3-86eb-4803-be50-0ceb52ec31b7) Sanctuary
 
 # _**World Generation**_
 
