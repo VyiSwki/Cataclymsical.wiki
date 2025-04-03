@@ -1,6 +1,6 @@
 Astro Jelly
 
-Pretty mobs that fly in the sky. They can be found floating near Asteroid. Dont be fooled though, getting too close to these mobs they will explode and deals high amounts of damage and knockback. 
+Pretty mobs that fly in the sky. They can be found floating near [Asteroid](https://github.com/Swkiee/Cataclymsical/wiki/Asteroid). Dont be fooled though, getting too close to these mobs they will explode and deals high amounts of damage and knockback. 
 
 Shooting one with a projectile will make them explode and drop Astral Jel.
 
