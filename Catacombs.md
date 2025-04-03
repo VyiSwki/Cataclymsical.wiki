@@ -2,6 +2,6 @@ Stone Dungeon are the most basic and common dungeon to find. Stone dungeons Are 
 
 Among all the normal hostile mobs there is one new mob, the [Stone Golem](https://github.com/Swkiee/Cataclymsical/wiki/Stone-Golem).
 
-![image](https://github.com/user-attachments/assets/5ea20592-f921-402c-9056-3240134f0cb8)
+![image](https://github.com/user-attachments/assets/4a0cdb0b-5cb1-4b3b-8d21-e5b42e0847d4)
 
-![image](https://github.com/user-attachments/assets/742d02d3-9ac0-48ce-903d-e71c9c46db63)
+![image](https://github.com/user-attachments/assets/1936e313-3a5f-4886-b02b-bbc3f93c51fb)
