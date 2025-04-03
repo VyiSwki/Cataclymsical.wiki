@@ -28,21 +28,21 @@
 
 # _**Mobs**_
 
-[Stone Golem](https://github.com/Swkiee/Cataclymsical/wiki/Stone-Golem)
+![stone_golem_egg](https://github.com/user-attachments/assets/9b2a874d-2654-475e-b2b7-62156a8a1376) [Stone Golem](https://github.com/Swkiee/Cataclymsical/wiki/Stone-Golem)
 
-[Starling](https://github.com/Swkiee/Cataclymsical/wiki/Starling)
+![starling_egg](https://github.com/user-attachments/assets/c2e93533-ec5c-48fa-bf68-3e0d878abc67) [Starling](https://github.com/Swkiee/Cataclymsical/wiki/Starling)
 
-[Astro Jelly](https://github.com/Swkiee/Cataclymsical/wiki/Astro-Jelly)
+![astro_jelly_egg](https://github.com/user-attachments/assets/87f92a7c-b6b8-446d-bbff-1d34dfa5f050) [Astro Jelly](https://github.com/Swkiee/Cataclymsical/wiki/Astro-Jelly)
 
-[FeralBloom](https://github.com/Swkiee/Cataclymsical/wiki/FeralBloom)
+![feralbloom_egg](https://github.com/user-attachments/assets/3cbd4dd7-4e43-4c15-9770-e532195a8a9a) [FeralBloom](https://github.com/Swkiee/Cataclymsical/wiki/FeralBloom)
 
-[Verdant Skeleton](https://github.com/Swkiee/Cataclymsical/wiki/Verdant-Skeleton)
+![verdant_skeleton_egg](https://github.com/user-attachments/assets/52a4ab82-551f-4e5a-9ca9-9cf6ae661757) [Verdant Skeleton](https://github.com/Swkiee/Cataclymsical/wiki/Verdant-Skeleton)
 
-[Gneiss Golem](https://github.com/Swkiee/Cataclymsical/wiki/Gneiss-Golem)
+![gneiss_golem_egg](https://github.com/user-attachments/assets/0c90e627-e602-4300-bcd6-47195d002173) [Gneiss Golem](https://github.com/Swkiee/Cataclymsical/wiki/Gneiss-Golem)
 
 # _**Bosses**_
 
-[Verdant Sentinel](https://github.com/Swkiee/Cataclymsical/wiki/Verdant-Sentinel)
+![verdant_sentinel_egg](https://github.com/user-attachments/assets/49deff3f-8a5f-4b14-ba80-fb68237522f1) [Verdant Sentinel](https://github.com/Swkiee/Cataclymsical/wiki/Verdant-Sentinel)
 
 
 # _**Structures**_
