@@ -4,4 +4,4 @@ Every attack can disable the players shield so watch out! When The Sentinel is l
 
 Health: 450
 
-![verdant_sentinel](https://github.com/user-attachments/assets/432c2b9a-87ad-4840-a7d7-83a30c3e4041)
+![awdawda](https://github.com/user-attachments/assets/794caa75-18c1-4271-9f67-9d9b32843fd3)
