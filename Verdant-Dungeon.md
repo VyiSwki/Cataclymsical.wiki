@@ -4,7 +4,7 @@ Verdant Dungeon is for mid-late game with a new Boss, the [Verdant Sentinel](htt
 
 
 
-Some rooms have large vaults that can only be opened with Verdant Keys
+Some rooms have large vaults that can only be opened with Verdant Keys. These vaults have chests with Better loot and even a Master Verdant Key
 
 ![image](https://github.com/user-attachments/assets/16589da3-a83d-45e5-8cf6-69d66e11df0d)
 
