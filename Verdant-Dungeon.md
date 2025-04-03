@@ -2,7 +2,9 @@ Verdant Dungeon is made up of a new mud like stone called [Gneiss](https://githu
 
 Verdant Dungeon is for mid-late game with a new Boss, the [Verdant Sentinel](https://github.com/Swkiee/Cataclymsical/wiki/Verdant-Sentinel)
 
+![Minecraft 4_3_2025 2_47_01 AM](https://github.com/user-attachments/assets/aa955b09-5371-49ef-87ae-8a275225c3dc)
 
+![Minecraft 4_3_2025 2_47_51 AM](https://github.com/user-attachments/assets/d31ad3ff-d8b6-4a21-9ec5-5bda7bc9809a)
 
 Some rooms have large vaults that can only be opened with Verdant Keys. These vaults have chests with Better loot and even a Master Verdant Key
 
