@@ -13,3 +13,7 @@ Some rooms have large vaults that can only be opened with Verdant Keys. These va
 
 In every Verdant Dungeon there is a Door in the middle of the dungeon. Use the Master Verdant Key to open it.
 
+![image](https://github.com/user-attachments/assets/b52267e8-25f6-4e9d-bc49-38a588f54a24)
+
+
+![Minecraft 4_3_2025 2_48_08 AM](https://github.com/user-attachments/assets/5e7d0d0c-17df-4d87-8aaa-cd686f4b4c0b)
