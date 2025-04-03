@@ -38,6 +38,8 @@
 
 [Verdant Skeleton](https://github.com/Swkiee/Cataclymsical/wiki/Verdant-Skeleton)
 
+[Gneiss Golem](https://github.com/Swkiee/Cataclymsical/wiki/Gneiss-Golem)
+
 # _**Bosses**_
 
 [Verdant Sentinel](https://github.com/Swkiee/Cataclymsical/wiki/Verdant-Sentinel)
