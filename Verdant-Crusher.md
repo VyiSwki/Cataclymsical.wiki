@@ -5,6 +5,8 @@ Verdant Crusher can be crafted with [Verdant Shards](https://github.com/Swkiee/C
 
 `Floret Element`
 
+`Floret Ore`
+
 `Floret Block`
 
 `Feralplast`
@@ -12,6 +14,8 @@ Verdant Crusher can be crafted with [Verdant Shards](https://github.com/Swkiee/C
 `Polished Feralplast`
 
 `Feralplast Brick`
+
+`Feral Roots`
 
 
 ![waddw](https://github.com/user-attachments/assets/3947d817-a8b2-4d0d-95c1-7c27ec84092f)
