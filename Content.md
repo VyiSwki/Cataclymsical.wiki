@@ -1,11 +1,3 @@
-# _**Progression**_
-
-Early Game
-
-Mid Game 
-
-End Game
-
 # _**Blocks**_
 
 ![verdant_crusher_side](https://github.com/user-attachments/assets/426846a4-4e6f-4e1a-abb6-166bba0966a5) [Verdant Crusher](https://github.com/Swkiee/Cataclymsical/wiki/Verdant-Crusher)
