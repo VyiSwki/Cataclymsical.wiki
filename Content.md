@@ -23,8 +23,6 @@
 
 ![verdant_shard](https://github.com/user-attachments/assets/cf94896b-4e3e-4a09-a7a3-8996e61aa200) [Verdant Shard](https://github.com/Swkiee/Cataclymsical/wiki/Verdant-Shard)
 
-![astral_ingot](https://github.com/user-attachments/assets/e39ea523-1a98-4cf7-a7c8-231efc2ac754) [Astral Ingot](https://github.com/Swkiee/Cataclymsical/wiki/Astral-Ingot)
-
 ![shard_of_calamity](https://github.com/user-attachments/assets/0198a15c-3a65-4a74-a285-1c26fb6d3cb8) [Shard of Calamity](https://github.com/Swkiee/Cataclymsical/wiki/Shard-of-Calamity)
 
 ![shard_of_cataclysm](https://github.com/user-attachments/assets/ff8fa612-c771-4080-9345-60e3a32e2e7f) [Shard of Cataclysm](https://github.com/Swkiee/Cataclymsical/wiki/Shard-of-Cataclysm)
