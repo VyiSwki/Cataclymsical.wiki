@@ -1,1 +1,3 @@
-WIP
+Astral Ore is a very useful material for weapons, elemental crafting and armor. Astral ore can be found high in the sky in asteroids. Astral ore can be mined with iron, golden or higher. When mined, Astral ore drops Astral Chunks. These chunks can be used to make Astral Alloy. This alloy is used to make most useful items in Cataclysmical
+
+![image](https://github.com/user-attachments/assets/5a6c3b87-d59c-4cf6-9413-ed6ee50ec832) 
