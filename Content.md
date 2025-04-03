@@ -8,8 +8,6 @@
 
 ![Elemental Weapons](https://github.com/user-attachments/assets/f9bc3f1d-8e80-4b4b-bacc-3361c09aa947) [Elemental Weapons](https://github.com/Swkiee/Cataclymsical/wiki/Elemental-Weapons)
 
-![verdant_blade](https://github.com/user-attachments/assets/11bffaa6-bf28-4c22-a33f-4ab3f02aa557) [Verdant Blade](https://github.com/Swkiee/Cataclymsical/wiki/Verdant-Blade)
-
 ![master_verdant_key](https://github.com/user-attachments/assets/2a08bc6e-5c89-49db-a6ff-9a54c9fa05e1) [Verdant Keys](https://github.com/VyiSwki/Cataclymsical/wiki/Verdant-Keys)
 
 
