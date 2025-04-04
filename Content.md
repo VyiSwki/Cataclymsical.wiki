@@ -59,6 +59,6 @@
 
 # _**General Changes**_
 
-[Armor Stats](https://github.com/VyiSwki/Cataclymsical/wiki/Armor-Stats)
+![stellar_chestplate](https://github.com/user-attachments/assets/4d4cb1c9-6c91-4519-8d35-51f7bba96bd5) [Armor Stats](https://github.com/VyiSwki/Cataclymsical/wiki/Armor-Stats)
 
 Ore Generation
