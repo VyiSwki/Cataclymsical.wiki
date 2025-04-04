@@ -26,7 +26,7 @@ _Floret Wand projectile deals poison damage_
 
 _Solar Wand projectile deals fire damage_
 
-**Tablets are used to give wands different outputs. They can be Found in rare structures or dropped by mobs and bosses. **
+**Tablets are used to give wands different outputs. They can be Found in rare structures or dropped by mobs and bosses.**
 
 Output types:
 
