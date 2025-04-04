@@ -4,6 +4,10 @@ Astral ore can be mined with iron, golden or higher. When mined, Astral ore drop
 
 ![image](https://github.com/user-attachments/assets/5a6c3b87-d59c-4cf6-9413-ed6ee50ec832)
 
-Weapon Stats:
+**Weapon Stats:**
 
-Astral Blade
+**Astral Blade**
+
+**Damage**: 7
+
+_Each attack has a 50% chance to deal a astral crit. When right clicking and crouching the player can do a astral jump_
