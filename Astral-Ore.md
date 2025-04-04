@@ -14,4 +14,4 @@ _Each attack has a 50% chance to deal a astral crit. When right clicking and cro
 
 ![stellar_charm](https://github.com/user-attachments/assets/255b1211-55c1-4919-aec7-c9dd3d684fa6) **Stellar Charm**
 
-_Right click to apply. When applied, The player gets +1 Astral Regeneration and 1 Astral Thorns. right click again to remove the effects._
+_Right click to apply. When applied, The player gets [+1 Astral Regeneration](https://github.com/VyiSwki/Cataclymsical/wiki/Armor-Stats) and [1 Astral Thorns](https://github.com/VyiSwki/Cataclymsical/wiki/Armor-Stats). right click again to remove the effects._
