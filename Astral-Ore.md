@@ -11,3 +11,7 @@ Astral ore can be mined with iron, golden or higher. When mined, Astral ore drop
 **Damage**: 7
 
 _Each attack has a 50% chance to deal a astral crit. When right clicking and crouching the player can do a astral jump_
+
+**Stellar Charm**
+
+_Right click to apply. When applied, The player gets +1 Astral Regeneration and 1 Astral Thorns. right click again to remove the effects._
