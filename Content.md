@@ -59,6 +59,6 @@
 
 # _**General Changes**_
 
-Armor Stats
+[Armor Stats](https://github.com/VyiSwki/Cataclymsical/wiki/Armor-Stats)
 
 Ore Generation
