@@ -2,14 +2,13 @@ Wands are the most simple way to control and use elemental magic. They are simpl
 
 Every wand has a basic shooter attack without a tablet. To use a tablet, simply sneak and use/right click.
 
-**Floret Wand**
+![floret_wand](https://github.com/user-attachments/assets/8a4edadb-e5b2-43d3-b06d-2ddb05128285)**Floret Wand**
 
 **Base Projectile Damage:** 5-8
 
 **Uses:** Feral Tablets
 
-
-**Solar Wand**
+![solar_wand](https://github.com/user-attachments/assets/bc418797-9fce-4149-9cf5-88d3de3ef1ac)**Solar Wand**
 
 **Base Projectile Damage:** 8-10
 
