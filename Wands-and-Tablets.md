@@ -2,7 +2,7 @@ Wands are the most simple way to control and use elemental magic. They are simpl
 
 Every wand has a basic shooter attack without a tablet. To use a tablet, simply sneak and use/right click.
 
-Stellar Wand
+![stellar_wand](https://github.com/user-attachments/assets/7b4a8824-a17e-49e6-8188-d2a6774199b2) Stellar Wand
 
 **Base Projectile Damage:** 5-6
 
