@@ -59,6 +59,6 @@
 
 # _**General Changes**_
 
-Recipes
+Armor Stats
 
 Ore Generation
