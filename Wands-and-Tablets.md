@@ -2,17 +2,29 @@ Wands are the most simple way to control and use elemental magic. They are simpl
 
 Every wand has a basic shooter attack without a tablet. To use a tablet, simply sneak and use/right click.
 
-![floret_wand](https://github.com/user-attachments/assets/8a4edadb-e5b2-43d3-b06d-2ddb05128285)**Floret Wand**
+Stellar Wand
+
+**Base Projectile Damage:** 5-6
+
+**Uses:** None
+
+Stellar Wand projectile has a 50% chance to deal a astral crit dealing extra damage
+
+![floret_wand](https://github.com/user-attachments/assets/8a4edadb-e5b2-43d3-b06d-2ddb05128285) **Floret Wand**
 
 **Base Projectile Damage:** 5-8
 
 **Uses:** Feral Tablets
 
-![solar_wand](https://github.com/user-attachments/assets/bc418797-9fce-4149-9cf5-88d3de3ef1ac)**Solar Wand**
+Floret Wand projectile deals poison damage
+
+![solar_wand](https://github.com/user-attachments/assets/bc418797-9fce-4149-9cf5-88d3de3ef1ac) **Solar Wand**
 
 **Base Projectile Damage:** 8-10
 
 **Uses:** Solar Tablets
+
+Solar Wand projectile deals fire damage
 
 Tablets are used to give wands different outputs. They can be Found in rare structures or dropped by mobs and bosses. 
 
