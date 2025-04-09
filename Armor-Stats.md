@@ -8,7 +8,7 @@ List of Armor stats:
 
 * **+1 Astral Regeneration**
 
-`Having full Astral armor gives the player Regeneration`
+`Attacking any mob has a chance to give Regeneration`
 
 * **+1 Full Armor Astral Thorns**
 
