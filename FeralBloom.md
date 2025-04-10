@@ -2,4 +2,5 @@ FeralBloom spawns only in the [Verdant Dungeon](https://github.com/Swkiee/Catacl
 
 They have a rare chance to drop Feralplast, Verdant Key and or a Floret Tablet.
 
-![feralbloom](https://github.com/user-attachments/assets/78e03562-b73c-4c48-8f4c-a7377d5f6004)
+
+![feralbloom](https://github.com/user-attachments/assets/f3e14746-1e73-47f4-b075-37f50818b57a)
