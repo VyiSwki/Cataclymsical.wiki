@@ -1,4 +1,4 @@
-Stone Dungeon are the most basic and common dungeon to find. Stone dungeons Are Mostly dark and home to many hostile mobs such as Zombies, Skeletons and cave spiders.
+Catacombs are the most basic and common dungeon to find. Catacombs Are Mostly dark and home to many hostile mobs such as Zombies, Skeletons and cave spiders.
 
 Among all the normal hostile mobs there is one new mob, the [Stone Golem](https://github.com/Swkiee/Cataclymsical/wiki/Stone-Golem).
 
