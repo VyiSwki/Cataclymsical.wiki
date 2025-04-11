@@ -49,7 +49,7 @@
 
 ![asteroid](https://github.com/user-attachments/assets/d6151276-8720-4b9c-b62f-94c5c0eb1ea4) [Asteroid Field](https://github.com/Swkiee/Cataclymsical/wiki/Asteroid)
 
-![stone](https://github.com/user-attachments/assets/f2165ae2-13df-4d5a-8511-9572f7f38ec9) [Catacombs](https://github.com/VyiSwki/Cataclymsical/wiki/Catacombs)
+![stonebrick_mossy](https://github.com/user-attachments/assets/795c439e-4af0-4970-8d0b-9f3dabc686e7) [Catacombs](https://github.com/VyiSwki/Cataclymsical/wiki/Catacombs)
 
 ![gneiss_brick](https://github.com/user-attachments/assets/4eb484b9-dfaa-4a5d-a7f2-7ff58fa89ce1) [Verdant Dungeon](https://github.com/Swkiee/Cataclymsical/wiki/Verdant-Dungeon)
 
