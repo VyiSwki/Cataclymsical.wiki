@@ -4,7 +4,7 @@
 
 ![astral_ore](https://github.com/user-attachments/assets/940dbc48-45cb-46f2-8efc-1c7cba437215) [Astral Ore](https://github.com/Swkiee/Cataclymsical/wiki/Astral-Ore)
 
-Platinum Ore
+Platinum Ore (1.6 update)
 
 # _**Unique Items**_
 
