@@ -4,6 +4,8 @@
 
 ![astral_ore](https://github.com/user-attachments/assets/940dbc48-45cb-46f2-8efc-1c7cba437215) [Astral Ore](https://github.com/Swkiee/Cataclymsical/wiki/Astral-Ore)
 
+Platinum Ore
+
 # _**Unique Items**_
 
 ![Elemental Weapons](https://github.com/user-attachments/assets/f9bc3f1d-8e80-4b4b-bacc-3361c09aa947) [Elemental Weapons](https://github.com/Swkiee/Cataclymsical/wiki/Elemental-Weapons)
