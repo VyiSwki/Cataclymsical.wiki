@@ -11,6 +11,6 @@ This Addon is unfinished, if you have any bug reports please tell me in the [Dis
 
 Download Cataclysmical 1.5.1 [download](https://www.mediafire.com/file/9jb5lmvephnvnuw/Cataclysmical.mcaddon/file) [Mcpedl](https://mcpedl.com/cataclysmical/) [CurseForge](https://www.curseforge.com/minecraft-bedrock/addons/cataclysmical)
 
-![shards](https://github.com/user-attachments/assets/405846c7-e0ef-42cd-8fe1-91c8cc85dc1a)
+![DWDWA](https://github.com/user-attachments/assets/ab06f6aa-8e49-4379-99f6-d73c24a6dd93)
 
 `This wiki is still a Work in progress!`
