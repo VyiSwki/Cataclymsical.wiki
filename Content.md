@@ -63,6 +63,7 @@
 
 # _**General Changes**_
 
-Terror System 
+![disruption_catalyst](https://github.com/user-attachments/assets/65c457eb-e4a5-436c-a05e-302d9029172d) Terror System 
+
 
 Ore Generation
