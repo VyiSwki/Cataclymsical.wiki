@@ -14,8 +14,9 @@ _**These Weapons can not be enchanted, but can be repaired.**_
 `Damage: 10`
 
 `attacks have a floret slash that hits multiple mobs at a time and poisons them.`
+<img width="16" height="16" alt="morningstar" src="https://github.com/user-attachments/assets/531ad26d-1ef9-4c6b-bcf2-32324f080afe" />
 
-![test](<img width="32" height="32" alt="blooming_war_axe" src="https://github.com/user-attachments/assets/41f75705-aefa-4198-8e69-ab2f62da8262" />) **Morning Star**
+morning_star
 
 `Damage: 8`
 
