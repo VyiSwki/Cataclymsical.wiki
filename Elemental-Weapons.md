@@ -28,4 +28,4 @@ _**These Weapons can not be enchanted, but can be repaired.**_
 
 `Damage: 12`
 
-`Deals fire damage. Normal attacks have a Solar Blast that deals 12 damage and knockback. This blast has a 5 second cooldown.`
+`Attacks have a chance to give solar flame effect. Right click to **Set your heart ablaze**`
