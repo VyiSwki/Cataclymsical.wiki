@@ -13,4 +13,4 @@ _**These Weapons can not be enchanted, but can be repaired.**_
 
 `Damage: 8`
 
-`Deals fire damage. Normal attacks have a Solar Blast that deals 16 extra damage and knockback. This blast has a 5 second cooldown.`
+`Deals fire damage. Normal attacks have a Solar Blast that deals 12 damage and knockback. This blast has a 5 second cooldown.`
