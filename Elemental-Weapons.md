@@ -28,4 +28,4 @@ _**These Weapons can not be enchanted, but can be repaired.**_
 
 `Damage: 12`
 
-`Attacks have a chance to give solar flame effect. Right click to Set your heart ablaze. In this state you will be set on fire but deal 20 damage, Speed, Resistance and every attack will give solar flame effect. 30 second cooldown`
+`Attacks have a chance to give solar flame effect. Right click to Set your heart ablaze. In this state you will be set on fire but deal 20 damage, Speed, Resistance and every attack will give solar flame effect with a 30 second cooldown. Fire Resistance will not work` 
