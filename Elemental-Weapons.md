@@ -9,7 +9,13 @@ _**These Weapons can not be enchanted, but can be repaired.**_
 
 `Deals poison damage. Normal attacks have a floret slash that hits multiple mobs at a time and poisons them. This slash has a 3.5 second cooldown.`
 
-![morningstar](https://github.com/user-attachments/assets/ce6f4d97-e267-4a65-a81d-3f74abfa6595) **Morning Star**
+![floret_hatchet](https://github.com/user-attachments/assets/4749f00a-354f-4062-81e3-15df58820851) **Floret War Axe.**
+
+`Damage: 10`
+
+`attacks have a floret slash that hits multiple mobs at a time and poisons them.`
+
+![test](<img width="32" height="32" alt="blooming_war_axe" src="https://github.com/user-attachments/assets/41f75705-aefa-4198-8e69-ab2f62da8262" />) **Morning Star**
 
 `Damage: 8`
 
