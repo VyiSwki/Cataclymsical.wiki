@@ -11,6 +11,6 @@ _**These Weapons can not be enchanted, but can be repaired.**_
 
 ![morningstar](https://github.com/user-attachments/assets/ce6f4d97-e267-4a65-a81d-3f74abfa6595) **Morning Star**
 
-`Damage: 9`
+`Damage: 8`
 
 `Deals fire damage. Normal attacks have a Solar Blast that deals 16 extra damage and knockback. This blast has a 5 second cooldown.`
