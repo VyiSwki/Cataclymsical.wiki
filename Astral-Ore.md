@@ -6,12 +6,8 @@ Astral ore can be mined with iron or higher. When mined, Astral ore drops Astral
 
 **Weapon Stats:**
 
-![astral_blade](https://github.com/user-attachments/assets/db306029-ce66-4148-85fb-cd3751575958) **Astral Blade**
+<img width="282" height="113" alt="image" src="https://github.com/user-attachments/assets/88662e30-a909-42e4-8466-53a0c794a187" />
 
 **Damage**: 7
 
-_Each attack has a 50% chance to deal a astral crit. When right clicking and crouching the player can do a astral jump_
-
-![stellar_charm](https://github.com/user-attachments/assets/255b1211-55c1-4919-aec7-c9dd3d684fa6) **Stellar Charm**
-
-_Right click to apply. When applied, The player gets [+1 Astral Regeneration](https://github.com/VyiSwki/Cataclymsical/wiki/Armor-Stats) and [1 Astral Thorns](https://github.com/VyiSwki/Cataclymsical/wiki/Armor-Stats). right click again to remove the effects._
+_Each attack has a 30% chance to deal a astral crit.
