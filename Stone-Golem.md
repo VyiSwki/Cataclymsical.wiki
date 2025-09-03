@@ -1,4 +1,4 @@
-Stone Golem is a walking stone that slams on to the player dealing high amounts of damage. They can 1 shot a player wearing no armor, but they are very slow, clumsy and have bad vision. Stone Golems drop Stone and sometimes a random ore.
+Stone Golem is a walking stone that slams on to the player dealing high amounts of damage. They can almost 1 shot a player wearing no armor, but they are very slow, clumsy and have bad vision. Stone Golems drop Stone and sometimes a random ore.
 
 Stone Golems can be found in [Catacombs](https://github.com/VyiSwki/Cataclymsical/wiki/Catacombs) or rarely underground 
 
