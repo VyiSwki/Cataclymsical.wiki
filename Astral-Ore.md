@@ -6,7 +6,8 @@ Astral ore can be mined with iron or higher. When mined, Astral ore drops Astral
 
 **Weapon Stats:**
 
-<img width="282" height="113" alt="image" src="https://github.com/user-attachments/assets/88662e30-a909-42e4-8466-53a0c794a187" />
+<img width="282" height="113" alt="image" src="https://github.com/user-attachments/assets/6acea566-198e-4a77-9d8a-da9256d25d07" />
+
 
 **Damage**: 7
 
