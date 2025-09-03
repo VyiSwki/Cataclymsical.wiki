@@ -5,7 +5,7 @@ _**Each Skeleton has a chance to drop a Verdant Key**_
 
 The second weakest Type of Verdant Skeleton, and the most common.
 
-![verdant_skeleton](https://github.com/user-attachments/assets/c7a0f5a1-5062-41ac-9f52-48a27a763902)
+<img width="304" height="532" alt="verdant_skeleton" src="https://github.com/user-attachments/assets/94e97fab-76b4-4e26-bf19-07103867983c" />
 
 The strongest type of Verdant Skeleton, The brute. They hold shields that can be broken with a axe or spamming enough to break it.
 
