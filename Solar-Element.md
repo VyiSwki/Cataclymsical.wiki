@@ -1,1 +1,1 @@
-WIP
+Solar Element is one of the main elements and can be found randomly in Flare Stars, or the Sanctum. When mining Solar ore, it has a 50% chance to burst and blast the player away. Solar ore can only be mined with a Netherite Pickaxe
