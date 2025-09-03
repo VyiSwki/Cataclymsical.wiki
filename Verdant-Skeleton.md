@@ -11,6 +11,6 @@ The strongest type of Verdant Skeleton, The brute. They hold shields that can be
 
 <img width="354" height="532" alt="verdant_skeleton" src="https://github.com/user-attachments/assets/0d9e13d3-4f08-4821-8ea8-3d8e88e40644" />
 
-The Weakest Type of Verdant Skeleton, The Charger. These skeletons hold daggers and are the fastest skeletons but they have the lowest health.
+The Weakest Type of Verdant Skeleton, The Charger. These skeletons hold Hatchets and are the fastest skeletons but they have the lowest health.
 
-![awdawda](https://github.com/user-attachments/assets/d31bb35f-c58f-4fff-8f37-59537e2ca2f9)
+<img width="302" height="530" alt="verdant_skeleton" src="https://github.com/user-attachments/assets/d1d715e5-ea7a-4408-b01f-241f0b0ce766" />
