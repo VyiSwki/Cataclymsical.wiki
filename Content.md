@@ -4,7 +4,7 @@
 
 ![astral_ore](https://github.com/user-attachments/assets/940dbc48-45cb-46f2-8efc-1c7cba437215) [Astral Ore](https://github.com/Swkiee/Cataclymsical/wiki/Astral-Ore)
 
-![deepslate_platinum_ore](https://github.com/user-attachments/assets/10590c01-910c-4d32-b212-1b506051c1b5) [Platinum Ore](https://github.com/VyiSwki/Cataclymsical/wiki/Platinum-Ore) (1.6 update)
+![deepslate_platinum_ore](https://github.com/user-attachments/assets/10590c01-910c-4d32-b212-1b506051c1b5) [Platinum Ore](https://github.com/VyiSwki/Cataclymsical/wiki/Platinum-Ore)
 
 # _**Unique Items**_
 
