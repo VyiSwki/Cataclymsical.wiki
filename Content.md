@@ -10,8 +10,6 @@
 
 ![Elemental Weapons](https://github.com/user-attachments/assets/f9bc3f1d-8e80-4b4b-bacc-3361c09aa947) [Elemental Weapons](https://github.com/Swkiee/Cataclymsical/wiki/Elemental-Weapons)
 
-![floret_exoblade](https://github.com/user-attachments/assets/9c9395da-5b57-4866-9366-b90e2e4ce6c2) [ExoBlades](https://github.com/VyiSwki/Cataclymsical/wiki/ExoBlades) (1.6 update)
-
 # _**Materials**_
 
 ![floret_element](https://github.com/user-attachments/assets/fe53b8ab-d84c-44d3-bf64-4fd36254bf94) [Floret Element](https://github.com/Swkiee/Cataclymsical/wiki/Floret-Element)
