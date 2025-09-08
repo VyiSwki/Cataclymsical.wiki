@@ -17,7 +17,7 @@ _**These Weapons can not be enchanted, but can be repaired.**_
 `On Hurt Mob: Poison aoe Damage and Summons 3 Floret Elements`
 
 
-<img width="16" height="16" alt="morningstar" src="https://github.com/user-attachments/assets/531ad26d-1ef9-4c6b-bcf2-32324f080afe" /> Morning Star
+<img width="16" height="16" alt="image" src="https://github.com/user-attachments/assets/69fbd8ab-440c-4a63-862f-420e9ccdf9c2" /> Morning Star
 
 `Damage: 8`
 
