@@ -18,26 +18,26 @@ To use the Elemental Alter and Alter Pedestals, the player needs 4 Alter Pedesta
 
 <img width="16" height="16" alt="image" src="https://github.com/user-attachments/assets/074bc439-28e5-4e21-ab2b-6fe43a57b22f" /> `Floret Ring: 4 Floret Element + Empty Ring`
 
-`Morning Star: 4 Solar Element + Netherite Sword`
+<img width="16" height="16" alt="image" src="https://github.com/user-attachments/assets/b7562573-2eed-49e4-9ca6-e37e615ceef2" /> `Morning Star: 4 Solar Element + Netherite Sword`
 
-`Solar Ring: 4 Solar Element + Empty Ring`
+<img width="16" height="16" alt="image" src="https://github.com/user-attachments/assets/1e31e72f-7f25-4c73-b439-a65959e254e9" /> `Solar Ring: 4 Solar Element + Empty Ring`
 
-`Stellar Ring: 4 Astral Element + Empty Ring`
+<img width="16" height="16" alt="image" src="https://github.com/user-attachments/assets/0204cecb-824a-4973-9506-169c63754afc" /> `Stellar Ring: 4 Astral Element + Empty Ring`
 
-`Calibrated Stellar Core: 4 Astral Element + Solar Core`
+<img width="16" height="16" alt="image" src="https://github.com/user-attachments/assets/0cf65ffe-5c8b-425d-9d50-4588980e1973" /> `Calibrated Stellar Core: 4 Astral Element + Solar Core`
 
-`Astral Dust: 4 Astral alloy + Glowstone Dust`
+<img width="16" height="16" alt="image" src="https://github.com/user-attachments/assets/8229822c-c5a5-49a6-aaca-65acb3b44cfb" /> `Astral Dust: 4 Astral alloy + Glowstone Dust`
 
-`Stellar Greatsword: 4 Astral alloy + Iron Sword`
+<img width="24" height="24" alt="image" src="https://github.com/user-attachments/assets/0084f269-d074-4541-b731-1f6dc8fa4219" /> `Stellar Greatsword: 4 Astral alloy + Iron Sword`
 
-`Stellar charm: 4 Astral alloy + Charm`
+<img width="16" height="16" alt="image" src="https://github.com/user-attachments/assets/fe37ca7b-81a0-4b52-b92f-8ff9694a0fdc" /> `Stellar charm: 4 Astral alloy + Charm`
 
-`Stellar Helmet: 4 Astral alloy + Iron Helmet`
+<img width="16" height="16" alt="image" src="https://github.com/user-attachments/assets/b4cfadb2-02ef-4a09-a00c-c23dcec6ac33" /> `Stellar Helmet: 4 Astral alloy + Iron Helmet`
 
-`Stellar Chestplate: 4 Astral alloy + Iron Chestplate`
+<img width="16" height="16" alt="image" src="https://github.com/user-attachments/assets/799e301e-80aa-4210-af1d-2f4e526518d0" /> `Stellar Chestplate: 4 Astral alloy + Iron Chestplate`
 
-`Stellar Leggings: 4 Astral alloy + Iron Leggings`
+<img width="16" height="16" alt="image" src="https://github.com/user-attachments/assets/7fc0d606-0355-4f40-9c15-acfe35ea0eb3" /> `Stellar Leggings: 4 Astral alloy + Iron Leggings`
 
-`Stellar Boots: 4 Astral alloy + Iron Boots`
+<img width="16" height="16" alt="image" src="https://github.com/user-attachments/assets/4b187cb2-ff26-490f-9407-1e2985460000" /> `Stellar Boots: 4 Astral alloy + Iron Boots`
 
 ![wdawdw](https://github.com/user-attachments/assets/cfb3485a-3198-4ff4-8b6a-39cef65d1136)
