@@ -40,4 +40,5 @@ To use the Elemental Alter and Alter Pedestals, the player needs 4 Alter Pedesta
 
 <img width="16" height="16" alt="image" src="https://github.com/user-attachments/assets/4b187cb2-ff26-490f-9407-1e2985460000" /> `Stellar Boots: 4 Astral alloy + Iron Boots`
 
-![wdawdw](https://github.com/user-attachments/assets/cfb3485a-3198-4ff4-8b6a-39cef65d1136)
+
+<img width="793" height="507" alt="dawd" src="https://github.com/user-attachments/assets/2b687630-65b5-4261-b8c9-5d4e3eae9181" />
