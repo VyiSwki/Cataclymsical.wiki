@@ -4,6 +4,9 @@ Among all the normal hostile mobs there is one new mob, the [Stone Golem](https:
 
 ![Minecraft 4_10_2025 11_54_24 PM](https://github.com/user-attachments/assets/bb02813b-fc46-45b1-ab95-9c945e7899d3)
 
-![image](https://github.com/user-attachments/assets/4a0cdb0b-5cb1-4b3b-8d21-e5b42e0847d4)
+<img width="750" height="420" alt="image" src="https://github.com/user-attachments/assets/67721602-5be5-4dce-8fdc-c7ccb2a2f61e" />
 
-![image](https://github.com/user-attachments/assets/1936e313-3a5f-4886-b02b-bbc3f93c51fb)
+<img width="747" height="413" alt="image" src="https://github.com/user-attachments/assets/2e317e08-c870-4029-a31f-e97cb9797351" />
+
+<img width="745" height="418" alt="image" src="https://github.com/user-attachments/assets/c5a6ab29-7c57-487f-83b7-f4b08fe497a8" />
+
