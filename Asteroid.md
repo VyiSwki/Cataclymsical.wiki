@@ -1,3 +1,3 @@
 Asteroid Fields can spawn high in the sky in every biome. Made out of Asteroid blocks, Polished Asteroid and Astral Dust, They are the key way to get [Astral Ore](https://github.com/Swkiee/Cataclymsical/wiki/Astral-Ore) and Amethyst. Asteroids are home to [Starling](https://github.com/Swkiee/Cataclymsical/wiki/Starling) and [Astro jelly](https://github.com/Swkiee/Cataclymsical/wiki/Astro-Jelly).
 
-![Minecraft 1_23_2025 12_21_23 AM](https://github.com/user-attachments/assets/0df18ee6-786f-4816-874d-184577c7846c)
+<img width="757" height="422" alt="image" src="https://github.com/user-attachments/assets/cbea05a1-794c-4f3f-a738-b28d1a832cdd" />
