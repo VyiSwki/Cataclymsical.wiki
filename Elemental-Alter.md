@@ -19,10 +19,17 @@ To use the Elemental Alter and Alter Pedestals, the player needs 4 Alter Pedesta
 
 `Morning Star: 4 Solar Element + Netherite Sword`
 
+`Solar Ring: 4 Solar Element + Empty Ring`
 
-`Astral Dust: 4 astral alloy + Glowstone Dust`
+`Stellar Ring: 4 Astral Element + Empty Ring`
 
-`Stellar Greatsword: 4 astral alloy + Iron Sword`
+`Calibrated Stellar Core: 4 Astral Element + Solar Core`
+
+`Astral Dust: 4 Astral alloy + Glowstone Dust`
+
+`Stellar Greatsword: 4 Astral alloy + Iron Sword`
+
+`Stellar charm: 4 Astral alloy + Charm`
 
 `Stellar Helmet: 4 Astral alloy + Iron Helmet`
 
@@ -30,6 +37,6 @@ To use the Elemental Alter and Alter Pedestals, the player needs 4 Alter Pedesta
 
 `Stellar Leggings: 4 Astral alloy + Iron Leggings`
 
-`Stellar Boots: 4 astral alloy + Iron Boots`
+`Stellar Boots: 4 Astral alloy + Iron Boots`
 
 ![wdawdw](https://github.com/user-attachments/assets/cfb3485a-3198-4ff4-8b6a-39cef65d1136)
