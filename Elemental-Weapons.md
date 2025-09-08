@@ -24,7 +24,7 @@ _**These Weapons can not be enchanted, but can be repaired.**_
 `Deals fire damage. Normal attacks have a Solar Blast that deals 12 damage and knockback. This blast has a 5 second cooldown.`
 
 
-<img width="32" height="32" alt="blazing_excalibur" src="https://github.com/user-attachments/assets/dfac0620-b0e1-47c8-9b79-905bbc4c1f66" /> Blazing Excalibur
+<img width="32" height="32" alt="image" src="https://github.com/user-attachments/assets/e3440e55-8193-4c41-ba3d-5db5d8046c16" /> Blazing Excalibur
 
 `Damage: 12`
 
