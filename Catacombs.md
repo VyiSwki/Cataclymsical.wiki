@@ -1,6 +1,6 @@
 Catacombs are the most basic and common dungeon to find. Catacombs Are Mostly dark and home to many hostile mobs such as Zombies, Skeletons and cave spiders.
 
-Among all the normal hostile mobs there is one new mob, the [Stone Golem](https://github.com/Swkiee/Cataclymsical/wiki/Stone-Golem).
+Among all the normal hostile mobs there are new mobs, [Stone Golems](https://github.com/Swkiee/Cataclymsical/wiki/Stone-Golem) and Skeleton Paladins.
 
 <img width="750" height="420" alt="image" src="https://github.com/user-attachments/assets/67721602-5be5-4dce-8fdc-c7ccb2a2f61e" />
 
