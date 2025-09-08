@@ -7,10 +7,10 @@ _**These Weapons can not be enchanted, but can be repaired.**_
 
 `Damage: 7`
 
-`On Hurt Mob: Poison aoe Damage and Summons 3 Floret Elements`
+`On Hurt Mob: Stun mobs and deal poison aoe Damage`
 
 
-<img width="32" height="32" alt="blooming_war_axe" src="https://github.com/user-attachments/assets/f0cc27d6-d5b7-491c-ac45-a89fc04d60e1" /> **Blooming War Axe.**
+<img width="32" height="32" alt="blooming_war_axe" src="https://github.com/user-attachments/assets/f0cc27d6-d5b7-491c-ac45-a89fc04d60e1" /> **EverBloom.**
 
 `Damage: 10`
 
