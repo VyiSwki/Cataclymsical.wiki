@@ -16,6 +16,7 @@ To use the Elemental Alter and Alter Pedestals, the player needs 4 Alter Pedesta
 <img width="16" height="16" alt="image" src="https://github.com/user-attachments/assets/a35294ff-733c-49db-a5a2-1554576cb8af" /> 
 `Floret Hatchet: 4 Floret Element + Verdant Hatchet`
 
+
 <img width="16" height="16" alt="image" src="https://github.com/user-attachments/assets/074bc439-28e5-4e21-ab2b-6fe43a57b22f" />
 `Floret Ring: 4 Floret Element + Empty Ring`
 
