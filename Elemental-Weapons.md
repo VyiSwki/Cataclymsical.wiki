@@ -7,7 +7,7 @@ _**These Weapons can not be enchanted, but can be repaired.**_
 
 `Damage: 7`
 
-`Deals poison damage. Normal attacks have a floret slash that hits multiple mobs at a time and poisons them. This slash has a 3.5 second cooldown.`
+`Poison aoe Damage and Summons 3 Floret Elements`
 
 
 <img width="32" height="32" alt="blooming_war_axe" src="https://github.com/user-attachments/assets/f0cc27d6-d5b7-491c-ac45-a89fc04d60e1" /> **Blooming War Axe.**
