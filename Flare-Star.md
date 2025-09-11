@@ -1,3 +1,3 @@
 Flare Stars Spawn anywhere in the nether. Flare Stars are made of Flare stone, Polished Flare stone and Solar ore.
 
-<img width="1366" height="768" alt="wdawdawdw" src="https://github.com/user-attachments/assets/72bccd77-2158-4d91-b1dd-bf4e9ca4a335" />
+<img width="757" height="419" alt="image" src="https://github.com/user-attachments/assets/b175afac-6215-4e57-b641-eee09ee0f7da" />
