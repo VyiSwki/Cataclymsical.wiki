@@ -55,7 +55,7 @@
 
 ![gneiss_brick](https://github.com/user-attachments/assets/4eb484b9-dfaa-4a5d-a7f2-7ff58fa89ce1) [Verdant Dungeon](https://github.com/Swkiee/Cataclymsical/wiki/Verdant-Dungeon)
 
-Flare Star
+<img width="16" height="16" alt="flare_stone" src="https://github.com/user-attachments/assets/fc46afef-a632-4f23-94b9-243fb4028573" /> [Flare Star](https://github.com/VyiSwki/Cataclymsical/wiki/Flare-Star)
 
 Sanctum
 
