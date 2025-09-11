@@ -6,6 +6,8 @@
 
 ![deepslate_platinum_ore](https://github.com/user-attachments/assets/10590c01-910c-4d32-b212-1b506051c1b5) [Platinum Ore](https://github.com/VyiSwki/Cataclymsical/wiki/Platinum-Ore)
 
+Phantasma Stabilizer
+
 # _**Unique Items**_
 
 ![Elemental Weapons](https://github.com/user-attachments/assets/f9bc3f1d-8e80-4b4b-bacc-3361c09aa947) [Elemental Weapons](https://github.com/Swkiee/Cataclymsical/wiki/Elemental-Weapons)
