@@ -6,7 +6,7 @@
 
 ![deepslate_platinum_ore](https://github.com/user-attachments/assets/10590c01-910c-4d32-b212-1b506051c1b5) [Platinum Ore](https://github.com/VyiSwki/Cataclymsical/wiki/Platinum-Ore)
 
-[Phantasma Stabilizer](https://github.com/VyiSwki/Cataclymsical/wiki/Phantasma-Stabilizer)
+<img width="16" height="16" alt="image" src="https://github.com/user-attachments/assets/cbbe3cfe-036a-4513-ada9-aa291d1647fd" /> [Phantasma Stabilizer](https://github.com/VyiSwki/Cataclymsical/wiki/Phantasma-Stabilizer)
 
 # _**Unique Items**_
 
