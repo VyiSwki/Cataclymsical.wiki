@@ -55,6 +55,16 @@
 
 ![gneiss_brick](https://github.com/user-attachments/assets/4eb484b9-dfaa-4a5d-a7f2-7ff58fa89ce1) [Verdant Dungeon](https://github.com/Swkiee/Cataclymsical/wiki/Verdant-Dungeon)
 
+Flare Star
+
+Sanctum
+
+Sun Ritual Arena
+
+Terror Crypt
+
+Vault Outpost
+
 # _**World Generation**_
 
 ![gneiss](https://github.com/user-attachments/assets/9068b972-bdcf-4940-ad37-d4da0a31e71a) [Gneiss Patches](https://github.com/Swkiee/Cataclymsical/wiki/Gneiss-Patches)
