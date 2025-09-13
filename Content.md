@@ -82,7 +82,7 @@
 
 # _**General Changes**_
 
-![disruption_catalyst](https://github.com/user-attachments/assets/65c457eb-e4a5-436c-a05e-302d9029172d) Terror System (1.6 update)
+<img width="16" height="16" alt="image" src="https://github.com/user-attachments/assets/ba202156-c234-416b-9682-261b4b881e94" /> Terror System
 
 
 Ore Generation
