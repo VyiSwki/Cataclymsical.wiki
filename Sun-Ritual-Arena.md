@@ -4,4 +4,4 @@ Sun Ritual Arena can be found anywhere in the nether. The main use for this stru
 
 Summon the Sun Tribunal by placing 8 Solar Cores inside the Occult Alters and a Sealed Heart in the middle. Right-clicking the Sealed Heart will summon the Sun Tribunal.
 
-<img width="541" height="480" alt="va" src="https://github.com/user-attachments/assets/b7e8d5cb-801a-45da-9886-9905ef99ccfe" />
+<img width="665" height="539" alt="sealed_heart" src="https://github.com/user-attachments/assets/a99dbc84-c99e-44bb-8db3-fb07a6fcc43d" />
