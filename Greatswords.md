@@ -7,10 +7,10 @@ Damage: ?
 
 Crit Damage: ?
 
-Stone Greatsword
+# **Stone Greatsword**
 
-Iron Greatsword
+# **Iron Greatsword**
 
-Diamond Greatsword
+# **Diamond Greatsword**
 
-Netherite Greatsword
+# **Netherite Greatsword**
