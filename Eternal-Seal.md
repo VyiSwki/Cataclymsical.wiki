@@ -10,5 +10,5 @@ After Defeating the Sun Tribunal a new age of Cataclysmical will be unlocked.
 
 Health: 800
 
-<img width="467" height="475" alt="sun_tribunal" src="https://github.com/user-attachments/assets/b7a272aa-e8c0-4ff0-b36b-ba6dc11bc889" />
+<img width="539" height="439" alt="sun_tribunal" src="https://github.com/user-attachments/assets/483e7edc-979e-40f4-bbc9-dce3d405955f" />
 
