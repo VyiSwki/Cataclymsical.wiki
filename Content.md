@@ -95,3 +95,5 @@
 # _**General Changes**_
 
 <img width="16" height="16" alt="image" src="https://github.com/user-attachments/assets/ba202156-c234-416b-9682-261b4b881e94" /> [Terror System](https://github.com/VyiSwki/Cataclymsical/wiki/Terror-System)
+
+Trinkets
