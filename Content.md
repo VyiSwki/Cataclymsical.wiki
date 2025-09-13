@@ -46,7 +46,7 @@
 
 <img width="16" height="16" alt="plasma_hive_egg" src="https://github.com/user-attachments/assets/f2f6f64b-6616-4d40-9225-a9444309e575" /> [Plasma Hive](https://github.com/VyiSwki/Cataclymsical/wiki/Plasma-Hive)
 
-Skeleton Paladin
+<img width="16" height="16" alt="skeleton_paladin_egg" src="https://github.com/user-attachments/assets/3a8341de-0635-4070-ae8a-ce1512d64fa7" /> [Skeleton Paladin](https://github.com/VyiSwki/Cataclymsical/wiki/Skeleton-Paladin)
 
 solarium
 
