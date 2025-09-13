@@ -59,7 +59,7 @@
 
 <img width="16" height="16" alt="polished_flare_stone" src="https://github.com/user-attachments/assets/df6cd9d7-8e8a-4d7c-b10c-6e97d0adef48" /> [Sanctum](https://github.com/VyiSwki/Cataclymsical/wiki/Sanctum)
 
-Sun Ritual Arena
+[Sun Ritual Arena](https://github.com/VyiSwki/Cataclymsical/wiki/Sun-Ritual-Arena)
 
 Terror Crypt
 
