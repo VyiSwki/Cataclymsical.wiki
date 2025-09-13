@@ -57,6 +57,8 @@
 
 ![verdant_sentinel_egg](https://github.com/user-attachments/assets/49deff3f-8a5f-4b14-ba80-fb68237522f1) [Verdant Sentinel](https://github.com/Swkiee/Cataclymsical/wiki/Verdant-Sentinel)
 
+Eternal Seal
+
 
 # _**Structures**_
 
