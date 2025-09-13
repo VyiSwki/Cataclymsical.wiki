@@ -12,7 +12,7 @@
 
 ![Elemental Weapons](https://github.com/user-attachments/assets/f9bc3f1d-8e80-4b4b-bacc-3361c09aa947) [Elemental Weapons](https://github.com/Swkiee/Cataclymsical/wiki/Elemental-Weapons)
 
-[Greatswords](https://github.com/VyiSwki/Cataclymsical/wiki/Greatswords)
+<img width="21" height="21" alt="diamond_greatsword" src="https://github.com/user-attachments/assets/9151e05e-8306-4c2c-bcfb-1c93c0b86ba0" /> [Greatswords](https://github.com/VyiSwki/Cataclymsical/wiki/Greatswords)
 
 Flawless Weapons
 
