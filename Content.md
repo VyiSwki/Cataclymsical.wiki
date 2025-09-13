@@ -44,7 +44,7 @@
 
 <img width="16" height="16" alt="plasma_egg" src="https://github.com/user-attachments/assets/a67ae8f0-291e-4856-b707-716b64a355ec" /> [Plasma](https://github.com/VyiSwki/Cataclymsical/wiki/Plasma)
 
-Plasma Hive
+<img width="16" height="16" alt="plasma_hive_egg" src="https://github.com/user-attachments/assets/f2f6f64b-6616-4d40-9225-a9444309e575" /> [Plasma Hive](https://github.com/VyiSwki/Cataclymsical/wiki/Plasma-Hive)
 
 Skeleton Paladin
 
