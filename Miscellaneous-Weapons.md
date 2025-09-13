@@ -10,7 +10,7 @@ Description: Chance to overload when shooting, also has a chance to burns the pl
 
 Projectile Damage: +14
 
-**Terror Skull Launcher**
+### <img width="16" height="16" alt="image" src="https://github.com/user-attachments/assets/83a30418-970c-46f5-9cb5-a783c8213bb2" /> **Terror Skull Launcher**
 
 Projectile Damage: +20
 
