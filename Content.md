@@ -8,11 +8,11 @@
 
 <img width="16" height="16" alt="image" src="https://github.com/user-attachments/assets/cbbe3cfe-036a-4513-ada9-aa291d1647fd" /> [Phantasma Stabilizer](https://github.com/VyiSwki/Cataclymsical/wiki/Phantasma-Stabilizer)
 
-<img width="16" height="16" alt="image" src="https://github.com/user-attachments/assets/de05b156-3b5b-4cf5-af2d-c022e72223d9" /> [Solar Tesla Coil](https://github.com/VyiSwki/Cataclymsical/wiki/Solar-Tesla-Coil)
+<img width="16" height="16" alt="recall_mirror" src="https://github.com/user-attachments/assets/96fea791-bfb3-4806-90d7-ac9a1feee4a7" /> <img width="16" height="16" alt="image" src="https://github.com/user-attachments/assets/de05b156-3b5b-4cf5-af2d-c022e72223d9" /> [Solar Tesla Coil](https://github.com/VyiSwki/Cataclymsical/wiki/Solar-Tesla-Coil)
 
 # _**Unique Items**_
 
-Miscellaneous Items
+[Miscellaneous Items](https://github.com/VyiSwki/Cataclymsical/wiki/Miscellaneous-Items)
 
 <img width="21" height="21" alt="diamond_greatsword" src="https://github.com/user-attachments/assets/9151e05e-8306-4c2c-bcfb-1c93c0b86ba0" /> [Greatswords](https://github.com/VyiSwki/Cataclymsical/wiki/Greatswords)
 
