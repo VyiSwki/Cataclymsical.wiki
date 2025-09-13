@@ -3,7 +3,7 @@ _Requires Novity API to work._
 Trinkets are useful accessories the player can use like in Terraria, each accessory does something different.
 
 
-<img width="16" height="16" alt="stellar_ring" src="https://github.com/user-attachments/assets/61e9e833-e90b-409d-ad19-52ab6cef0ed2" /> ### **Stellar Ring**
+### <img width="16" height="16" alt="stellar_ring" src="https://github.com/user-attachments/assets/61e9e833-e90b-409d-ad19-52ab6cef0ed2" /> **Stellar Ring**
 
 Cooldown: 4
 
@@ -13,7 +13,7 @@ Description: Chance to deal +3 Astral Crit Damage
 
 Slot: Trinket
 
-<img width="16" height="16" alt="stellar_ring" src="https://github.com/user-attachments/assets/e6221aed-4505-4574-aec1-8742750ad2e1" /> ### **Stellar Necklace**
+### <img width="16" height="16" alt="stellar_ring" src="https://github.com/user-attachments/assets/e6221aed-4505-4574-aec1-8742750ad2e1" /> **Stellar Necklace**
 
 Cooldown: 0
 
@@ -23,7 +23,7 @@ Description: Gain Slow Falling when falling
 
 Slot: Necklace
 
-<img width="16" height="16" alt="stellar_ring" src="https://github.com/user-attachments/assets/db176013-34ec-4cd0-92ac-77b56f7cc2b2" /> ### **Stellar Charm**
+### <img width="16" height="16" alt="stellar_ring" src="https://github.com/user-attachments/assets/db176013-34ec-4cd0-92ac-77b56f7cc2b2" /> **Stellar Charm**
 
 Cooldown: 5
 
@@ -33,7 +33,7 @@ Description: Gain Regeneration from killing undead mobs
 
 Slot: Charm
 
-<img width="16" height="16" alt="stellar_ring" src="https://github.com/user-attachments/assets/70f569f5-a80e-41bc-a0fa-74ee04e0b307" /> ### **Astro Jelly in a Bottle**
+### <img width="16" height="16" alt="stellar_ring" src="https://github.com/user-attachments/assets/70f569f5-a80e-41bc-a0fa-74ee04e0b307" /> **Astro Jelly in a Bottle**
 
 Cooldown: 5
 
@@ -43,7 +43,7 @@ Description: Gives the player a double jump (while crouching in the air)
 
 Slot: Trinket
 
-<img width="16" height="16" alt="stellar_ring" src="https://github.com/user-attachments/assets/4b5ae046-ac09-4ce7-82bd-103a1fabe7e7" /> ### **Calibrated Stellar Core**
+### <img width="16" height="16" alt="stellar_ring" src="https://github.com/user-attachments/assets/4b5ae046-ac09-4ce7-82bd-103a1fabe7e7" /> **Calibrated Stellar Core**
 
 Cooldown: 5
 
@@ -53,7 +53,7 @@ Description: Gain Regeneration when below 8 hearts, Regenerates players around y
 
 Slot: Charm
 
-<img width="16" height="16" alt="blooming_aegis" src="https://github.com/user-attachments/assets/339a2863-20f8-4276-8893-33261b28d808" /> ### **Blooming Aegis**
+### <img width="16" height="16" alt="blooming_aegis" src="https://github.com/user-attachments/assets/339a2863-20f8-4276-8893-33261b28d808" /> **Blooming Aegis**
 
 Cooldown: 35
 
@@ -63,7 +63,7 @@ Description: +2 Aegis Protection, Lesser Knockback Resistance and Poison mobs on
 
 Slot: Back
 
-<img width="16" height="16" alt="blooming_aegis" src="https://github.com/user-attachments/assets/7de56f97-4dfb-417f-9a35-6465c1e1be5e" /> ### **Floret Ring**
+### <img width="16" height="16" alt="blooming_aegis" src="https://github.com/user-attachments/assets/7de56f97-4dfb-417f-9a35-6465c1e1be5e" /> **Floret Ring**
 
 Cooldown: 60
 
@@ -73,7 +73,7 @@ Description: Summons a Verdant Minion when killing undead mobs
 
 Slot: Trinket
 
-<img width="16" height="16" alt="verdant_aegis" src="https://github.com/user-attachments/assets/c0f48c56-8985-4dfb-af47-b4ae93645c81" /> ### **Verdant Aegis**
+### <img width="16" height="16" alt="verdant_aegis" src="https://github.com/user-attachments/assets/c0f48c56-8985-4dfb-af47-b4ae93645c81" /> **Verdant Aegis**
 
 Cooldown: 35
 
@@ -83,7 +83,7 @@ Description: +1 Aegis Protection, Lesser Knockback Resistance
 
 Slot: Back
 
-<img width="16" height="16" alt="verdant_aegis" src="https://github.com/user-attachments/assets/6db6fb82-e67a-4e89-b217-f09c07ec25c9" /> ### **Floret Necklace**
+### <img width="16" height="16" alt="verdant_aegis" src="https://github.com/user-attachments/assets/6db6fb82-e67a-4e89-b217-f09c07ec25c9" /> **Floret Necklace**
 
 Cooldown: 0
 
@@ -93,7 +93,7 @@ Description: Immunity to Poison and Wither
 
 Slot: Necklace
 
-<img width="16" height="16" alt="floret_absorption" src="https://github.com/user-attachments/assets/b6a04c37-7c71-4489-a90a-6c999ab6fda5" /> ### **Floret Absorption**
+### <img width="16" height="16" alt="floret_absorption" src="https://github.com/user-attachments/assets/b6a04c37-7c71-4489-a90a-6c999ab6fda5" /> **Floret Absorption**
 
 Cooldown: 0
 
@@ -103,7 +103,7 @@ Description: Floret Ore gives xp
 
 Slot: Charm
 
-<img width="16" height="16" alt="verdant_ring" src="https://github.com/user-attachments/assets/4a54eebe-4fe9-4556-9d5c-feafce524a44" /> ### **Verdant Ring**
+### <img width="16" height="16" alt="verdant_ring" src="https://github.com/user-attachments/assets/4a54eebe-4fe9-4556-9d5c-feafce524a44" /> **Verdant Ring**
 
 Cooldown: 0
 
@@ -113,7 +113,7 @@ Description: Damage Reduction from Projectiles
 
 Slot: Trinket
 
-<img width="16" height="16" alt="solar_absorption" src="https://github.com/user-attachments/assets/bf79598d-6e2e-4b72-b95a-14ca6841b9a4" />### **Solar Absorption**
+### <img width="16" height="16" alt="solar_absorption" src="https://github.com/user-attachments/assets/bf79598d-6e2e-4b72-b95a-14ca6841b9a4" /> **Solar Absorption**
 
 Cooldown: 0
 
@@ -123,7 +123,7 @@ Description: Solar Ore gives xp
 
 Slot: Charm
 
-<img width="16" height="16" alt="solar_necklace" src="https://github.com/user-attachments/assets/fac82623-de2d-4d6d-924e-dced479341d8" /> ### **Solar Necklace**
+### <img width="16" height="16" alt="solar_necklace" src="https://github.com/user-attachments/assets/fac82623-de2d-4d6d-924e-dced479341d8" /> **Solar Necklace**
 
 Cooldown: 0
 
@@ -133,7 +133,7 @@ Description: Gain Fire Resistance and Resistance in the nether, but gives Weakne
 
 Slot: Necklace
 
-<img width="16" height="16" alt="solar_ring" src="https://github.com/user-attachments/assets/1e64f4e3-cb39-4296-a9dc-78a1bd464ebd" /> ### **Solar Ring**
+### <img width="16" height="16" alt="solar_ring" src="https://github.com/user-attachments/assets/1e64f4e3-cb39-4296-a9dc-78a1bd464ebd" /> **Solar Ring**
 
 Cooldown: 30
 
@@ -143,7 +143,7 @@ Description: Gain a burst of Fire Resistance and Strength when below 5 hearts
 
 Slot: Trinket
 
-<img width="16" height="16" alt="solar_aegis" src="https://github.com/user-attachments/assets/f7e09567-955e-44af-9c88-b3a0f7bf0c57" /> ### **Solar Aegis**
+### <img width="16" height="16" alt="solar_aegis" src="https://github.com/user-attachments/assets/f7e09567-955e-44af-9c88-b3a0f7bf0c57" /> **Solar Aegis**
 
 Cooldown: 30
 
@@ -153,7 +153,7 @@ Description: +3 Aegis Protection, Greater Knockback Resistance and Burns mobs on
 
 Slot: Back
 
-<img width="16" height="16" alt="phantasma_necklace" src="https://github.com/user-attachments/assets/c30523a5-c63b-4c48-b48a-8507844a9a12" /> ### **Phantasma Necklace**
+### <img width="16" height="16" alt="phantasma_necklace" src="https://github.com/user-attachments/assets/c30523a5-c63b-4c48-b48a-8507844a9a12" /> **Phantasma Necklace**
 
 Cooldown: 45
 
@@ -163,7 +163,7 @@ Description: Summons 2 baby Plasmas for each stage of Terror when below 5 hearts
 
 Slot: Necklace
 
-<img width="16" height="16" alt="phantasma_ring" src="https://github.com/user-attachments/assets/db8dd835-025c-4d66-b8cf-2adc0f4dd9fd" /> ### **Phantasma Ring**
+### <img width="16" height="16" alt="phantasma_ring" src="https://github.com/user-attachments/assets/db8dd835-025c-4d66-b8cf-2adc0f4dd9fd" /> **Phantasma Ring**
 
 Cooldown: 0
 
@@ -173,7 +173,7 @@ Description: Double xp for each stage of Terror
 
 Slot: Trinket
 
-<img width="16" height="16" alt="terror_eye" src="https://github.com/user-attachments/assets/35b60871-2bba-4a0a-bb6b-16ed214a126f" /> ### **Terror Eye**
+### <img width="16" height="16" alt="terror_eye" src="https://github.com/user-attachments/assets/35b60871-2bba-4a0a-bb6b-16ed214a126f" /> **Terror Eye**
 
 Cooldown: 0
 
@@ -183,7 +183,7 @@ Description: Reduces Terror Chance by half
 
 Slot: Face
 
-<img width="16" height="16" alt="sun_engine" src="https://github.com/user-attachments/assets/63a00e9c-6451-4e0e-acc5-ba827d1646d8" /> ### **Sun Engine**
+### <img width="16" height="16" alt="sun_engine" src="https://github.com/user-attachments/assets/63a00e9c-6451-4e0e-acc5-ba827d1646d8" /> **Sun Engine**
 
 Cooldown: 0
 
@@ -193,7 +193,7 @@ Description: Burns any mob near the player when below 5 hearts
 
 Slot: Charm
 
-<img width="16" height="16" alt="sun_necklace" src="https://github.com/user-attachments/assets/a0550664-6976-4650-b8bd-8187f2407e27" /> ### **Sun Necklace**
+### <img width="16" height="16" alt="sun_necklace" src="https://github.com/user-attachments/assets/a0550664-6976-4650-b8bd-8187f2407e27" /> **Sun Necklace**
 
 Cooldown: 0
 
@@ -205,7 +205,7 @@ Slot: Necklace
 
 Slot: Necklace
 
-<img width="16" height="16" alt="sun_ring" src="https://github.com/user-attachments/assets/9bfb73dc-fbc5-41ce-9859-2cf542cbaf4c" /> ### **Sun Ring**
+### <img width="16" height="16" alt="sun_ring" src="https://github.com/user-attachments/assets/9bfb73dc-fbc5-41ce-9859-2cf542cbaf4c" /> **Sun Ring**
 
 Cooldown: 0
 
