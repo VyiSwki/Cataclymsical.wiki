@@ -50,7 +50,7 @@
 
 <img width="16" height="16" alt="solarium_egg" src="https://github.com/user-attachments/assets/51dda6fb-0ef7-4979-a743-571573dc13eb" /> [Solarium](https://github.com/VyiSwki/Cataclymsical/wiki/Solarium)
 
-Solar Tesla
+<img width="16" height="16" alt="solar_tesla_egg" src="https://github.com/user-attachments/assets/76e20312-8d9d-4a87-bcbd-0bc667be51c3" /> [Solar Tesla](https://github.com/VyiSwki/Cataclymsical/wiki/Solar-Tesla)
 
 
 # _**Bosses**_
