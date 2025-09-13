@@ -63,7 +63,7 @@ Description: +2 Aegis Protection, Lesser Knockback Resistance and Poison mobs on
 
 Slot: Back
 
-### <img width="16" height="16" alt="blooming_aegis" src="https://github.com/user-attachments/assets/7de56f97-4dfb-417f-9a35-6465c1e1be5e" /> **Floret Ring**
+### <img width="16" height="16" alt="floret_ring" src="https://github.com/user-attachments/assets/92df75f4-b8be-42b9-bd4e-c17b3eb046de" /> **Floret Ring**
 
 Cooldown: 60
 
@@ -83,7 +83,7 @@ Description: +1 Aegis Protection, Lesser Knockback Resistance
 
 Slot: Back
 
-### <img width="16" height="16" alt="verdant_aegis" src="https://github.com/user-attachments/assets/6db6fb82-e67a-4e89-b217-f09c07ec25c9" /> **Floret Necklace**
+### <img width="16" height="16" alt="floret_necklace" src="https://github.com/user-attachments/assets/03d710ac-79b0-40bf-a7bb-e1f677b34dcc" /> **Floret Necklace**
 
 Cooldown: 0
 
