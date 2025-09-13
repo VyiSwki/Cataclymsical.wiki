@@ -12,13 +12,13 @@
 
 # _**Unique Items**_
 
+Miscellaneous Items
+
 <img width="21" height="21" alt="diamond_greatsword" src="https://github.com/user-attachments/assets/9151e05e-8306-4c2c-bcfb-1c93c0b86ba0" /> [Greatswords](https://github.com/VyiSwki/Cataclymsical/wiki/Greatswords)
 
 <img width="28" height="28" alt="verdant_greatsword" src="https://github.com/user-attachments/assets/a5bfb17c-399f-4d8c-99df-088812c106e1" /> [Flawless Weapons](https://github.com/VyiSwki/Cataclymsical/wiki/Flawless-Weapons)
 
 <img width="26" height="26" alt="platinum_halberd" src="https://github.com/user-attachments/assets/3620179c-f8a7-4160-a0f1-ddaa1c7ed009" /> [Miscellaneous Weapons](https://github.com/VyiSwki/Cataclymsical/wiki/Miscellaneous-Weapons)
-
-Miscellaneous Items
 
 <img width="24" height="24" alt="verdant_blade" src="https://github.com/user-attachments/assets/fa4a3bb5-786c-4010-9f08-d974f27beeef" /> [Boss Weapons](https://github.com/VyiSwki/Cataclymsical/wiki/Boss-Weapons)
 
