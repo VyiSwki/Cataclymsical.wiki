@@ -18,22 +18,22 @@ Projectile Damage: +20
 
 Projectile Damage: +12
 
-Description: Mobs Summon a Sun Orb on death. Breaking the orb will deal Area Damage to all mobs, Right click to summon Moonlight"
+Description: Mobs Summon a Sun Orb on death. Breaking the orb will deal Area Damage to all mobs, Right click to summon Moonlight
 
 **Moonlight**
 
 Projectile Damage: +10
 
-Description: Hold Crouch to summon a Phantom Blade, Right click to summon Sunlight"
+Description: Hold Crouch to summon a Phantom Blade, Right click to summon Sunlight
 
 **Stellar Mace**
 
 Projectile Damage: +18
 
-Description: Chance to overload when shooting, also has a chance to burns the player when holding
+Description: Attacking when on cooldown gives Weakness
 
 **Platinum Halberd**
 
 Projectile Damage: +8
 
-Description: Chance to overload when shooting, also has a chance to burns the player when holding
+Description: +4 Attack Damage to Elemental Mobs
