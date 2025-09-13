@@ -41,7 +41,7 @@ Description: +4 Damage to Elemental mobs
 
 Damage: +7
 
-Crit Damage: +3
+Astral Crit Damage: +3
 
 ### <img width="21" height="21" alt="image" src="https://github.com/user-attachments/assets/26e4393b-b02b-4eac-b8e1-dcc932518993" /> **Phantasma Greatsword**
 
