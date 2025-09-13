@@ -42,7 +42,7 @@
 
 ![gneiss_golem_egg](https://github.com/user-attachments/assets/0c90e627-e602-4300-bcd6-47195d002173) [Gneiss Golem](https://github.com/Swkiee/Cataclymsical/wiki/Gneiss-Golem)
 
-Plasma
+<img width="16" height="16" alt="plasma_egg" src="https://github.com/user-attachments/assets/a67ae8f0-291e-4856-b707-716b64a355ec" /> [Plasma](https://github.com/VyiSwki/Cataclymsical/wiki/Plasma)
 
 Plasma Hive
 
