@@ -31,7 +31,7 @@ Damage: +9
 
 Crit Damage: +2 
 
-<img width="21" height="21" alt="platinum_greatsword" src="https://github.com/user-attachments/assets/709f9a9b-1738-460d-9138-9819dc13ba81" /> **Platinum Greatsword**
+### <img width="21" height="21" alt="platinum_greatsword" src="https://github.com/user-attachments/assets/709f9a9b-1738-460d-9138-9819dc13ba81" /> **Platinum Greatsword**
 
 Damage: +6
 
