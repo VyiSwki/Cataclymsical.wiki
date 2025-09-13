@@ -59,11 +59,11 @@
 
 <img width="16" height="16" alt="polished_flare_stone" src="https://github.com/user-attachments/assets/df6cd9d7-8e8a-4d7c-b10c-6e97d0adef48" /> [Sanctum](https://github.com/VyiSwki/Cataclymsical/wiki/Sanctum)
 
-[Sun Ritual Arena](https://github.com/VyiSwki/Cataclymsical/wiki/Sun-Ritual-Arena)
+<img width="16" height="16" alt="chiseled_flare_stone" src="https://github.com/user-attachments/assets/6227be11-9cd4-4607-93e3-7cd1527f456b" /> [Sun Ritual Arena](https://github.com/VyiSwki/Cataclymsical/wiki/Sun-Ritual-Arena)
 
 Terror Crypt
 
-[Vault Outpost](https://github.com/VyiSwki/Cataclymsical/wiki/Vault-Outpost)
+<img width="16" height="16" alt="stone_andesite_smooth" src="https://github.com/user-attachments/assets/80a9d3a2-0aa1-4a84-81ec-8b06f04d80ea" /> [Vault Outpost](https://github.com/VyiSwki/Cataclymsical/wiki/Vault-Outpost)
 
 # _**World Generation**_
 
