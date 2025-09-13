@@ -11,3 +11,16 @@ Obtainability: ?
 Description: ?
 
 Slot: ?
+
+
+
+
+### **Stellar Ring**
+
+Cooldown: 4
+
+Obtainability: Elemental Crafting
+
+Description: Chance to deal +3 Astral Crit Damage
+
+Slot: Trinket
