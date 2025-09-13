@@ -30,3 +30,16 @@ Crit Damage: +2
 Damage: 9
 
 Crit Damage: +2 
+
+<img width="24" height="24" alt="image" src="https://github.com/user-attachments/assets/c3418959-75ba-47cf-b0b0-647d5899de55" /> **Stellar Greatsword**
+
+Damage: 7
+
+Crit Damage: +3
+
+
+
+
+
+
+
