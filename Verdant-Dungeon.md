@@ -14,4 +14,4 @@ In every Verdant Dungeon there is a Door in the middle of the dungeon. Use a Mas
 
 <img width="836" height="439" alt="image" src="https://github.com/user-attachments/assets/4e783b67-ff54-46ec-8d99-56d086fc6374" />
 
-![Minecraft 4_3_2025 2_48_08 AM](https://github.com/user-attachments/assets/5e7d0d0c-17df-4d87-8aaa-cd686f4b4c0b)
+<img width="843" height="432" alt="image" src="https://github.com/user-attachments/assets/c41dac34-d5ea-4967-8106-13c6be844e49" />
