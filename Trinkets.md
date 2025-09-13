@@ -13,7 +13,7 @@ Description: Chance to deal +3 Astral Crit Damage
 
 Slot: Trinket
 
-### <img width="16" height="16" alt="stellar_ring" src="https://github.com/user-attachments/assets/e6221aed-4505-4574-aec1-8742750ad2e1" /> **Stellar Necklace**
+### <img width="16" height="16" alt="stellar_necklace" src="https://github.com/user-attachments/assets/26ba7d22-b1e7-4dad-972f-dab53fe0e17c" />**Stellar Necklace**
 
 Cooldown: 0
 
@@ -23,7 +23,7 @@ Description: Gain Slow Falling when falling
 
 Slot: Necklace
 
-### <img width="16" height="16" alt="stellar_ring" src="https://github.com/user-attachments/assets/db176013-34ec-4cd0-92ac-77b56f7cc2b2" /> **Stellar Charm**
+### <img width="16" height="16" alt="stellar_charm" src="https://github.com/user-attachments/assets/be97b123-9017-49e0-9659-c8360ef21243" />**Stellar Charm**
 
 Cooldown: 5
 
@@ -33,7 +33,7 @@ Description: Gain Regeneration from killing undead mobs
 
 Slot: Charm
 
-### <img width="16" height="16" alt="stellar_ring" src="https://github.com/user-attachments/assets/70f569f5-a80e-41bc-a0fa-74ee04e0b307" /> **Astro Jelly in a Bottle**
+### <img width="16" height="16" alt="astro_jelly_in_a_bottle" src="https://github.com/user-attachments/assets/8cddba3c-1d04-4ca7-a8cc-ca41f88f50c1" /> **Astro Jelly in a Bottle**
 
 Cooldown: 5
 
@@ -43,7 +43,7 @@ Description: Gives the player a double jump (while crouching in the air)
 
 Slot: Trinket
 
-### <img width="16" height="16" alt="stellar_ring" src="https://github.com/user-attachments/assets/4b5ae046-ac09-4ce7-82bd-103a1fabe7e7" /> **Calibrated Stellar Core**
+### <img width="16" height="16" alt="calibrated_stellar_core" src="https://github.com/user-attachments/assets/562f70d9-51c9-472e-b3d5-814e80b1f246" /> **Calibrated Stellar Core**
 
 Cooldown: 5
 
