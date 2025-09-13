@@ -17,7 +17,7 @@ Damage: +12
 
 Description: Summons a Verdant Sentinal fist
 
-### **Divine Scythe Of Heaven**
+### <img width="64" height="64" alt="image" src="https://github.com/user-attachments/assets/264b88c1-ad30-4b51-bdc2-b21ad4d28e8f" /> **Divine Scythe Of Heaven**
 
 Damage: +12
 
