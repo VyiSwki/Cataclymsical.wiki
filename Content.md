@@ -96,4 +96,4 @@
 
 <img width="16" height="16" alt="image" src="https://github.com/user-attachments/assets/ba202156-c234-416b-9682-261b4b881e94" /> [Terror System](https://github.com/VyiSwki/Cataclymsical/wiki/Terror-System)
 
-Trinkets
+<img width="16" height="16" alt="lunar_ring" src="https://github.com/user-attachments/assets/03c8cf40-9b23-4e8e-8ff6-05d4cd70e7a1" /> [Trinkets](https://github.com/VyiSwki/Cataclymsical/wiki/Trinkets)
