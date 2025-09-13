@@ -14,7 +14,7 @@
 
 <img width="21" height="21" alt="diamond_greatsword" src="https://github.com/user-attachments/assets/9151e05e-8306-4c2c-bcfb-1c93c0b86ba0" /> [Greatswords](https://github.com/VyiSwki/Cataclymsical/wiki/Greatswords)
 
-Flawless Weapons
+<img width="28" height="28" alt="verdant_greatsword" src="https://github.com/user-attachments/assets/a5bfb17c-399f-4d8c-99df-088812c106e1" /> [Flawless Weapons](https://github.com/VyiSwki/Cataclymsical/wiki/Flawless-Weapons)
 
 Miscellaneous Weapons
 
