@@ -9,7 +9,7 @@ Some mobs and bosses are intended to be hard. Enjoy and have fun!
 
 This Addon is unfinished, if you have any bug reports please tell me in the [Discord](https://discord.gg/Fc8gnss23A)
 
-Download Cataclysmical 1.5.2 [CurseForge](https://www.curseforge.com/minecraft-bedrock/addons/cataclysmical)
+Download Cataclysmical 1.6 [CurseForge](https://www.curseforge.com/minecraft-bedrock/addons/cataclysmical)
 
 ![DWDWA](https://github.com/user-attachments/assets/0c5b8dcd-1545-43fc-a260-42c57d475bc0)  
 
