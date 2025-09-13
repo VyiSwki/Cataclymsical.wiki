@@ -18,7 +18,7 @@
 
 <img width="28" height="28" alt="verdant_greatsword" src="https://github.com/user-attachments/assets/a5bfb17c-399f-4d8c-99df-088812c106e1" /> [Flawless Weapons](https://github.com/VyiSwki/Cataclymsical/wiki/Flawless-Weapons)
 
-Miscellaneous Weapons
+[Miscellaneous Weapons](https://github.com/VyiSwki/Cataclymsical/wiki/Miscellaneous-Weapons)
 
 # _**Useful Materials**_
 
