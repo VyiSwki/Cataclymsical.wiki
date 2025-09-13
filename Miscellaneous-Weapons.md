@@ -22,7 +22,7 @@ Description: Mobs Summon a Sun Orb on death. Breaking the orb will deal Area Dam
 
 ### <img width="32" height="32" alt="image" src="https://github.com/user-attachments/assets/218572ac-d979-4088-8b00-8c345818a9d2" /> **Moonlight**
 
-Damage: +10
+Damage: +15
 
 Description: Hold Crouch to summon a Phantom Blade, Right click to summon Sunlight
 
