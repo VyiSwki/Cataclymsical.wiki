@@ -13,7 +13,7 @@ Description: Chance to deal +3 Astral Crit Damage
 
 Slot: Trinket
 
-### <img width="16" height="16" alt="stellar_necklace" src="https://github.com/user-attachments/assets/26ba7d22-b1e7-4dad-972f-dab53fe0e17c" />**Stellar Necklace**
+### <img width="16" height="16" alt="stellar_necklace" src="https://github.com/user-attachments/assets/26ba7d22-b1e7-4dad-972f-dab53fe0e17c" /> **Stellar Necklace**
 
 Cooldown: 0
 
@@ -23,7 +23,7 @@ Description: Gain Slow Falling when falling
 
 Slot: Necklace
 
-### <img width="16" height="16" alt="stellar_charm" src="https://github.com/user-attachments/assets/be97b123-9017-49e0-9659-c8360ef21243" />**Stellar Charm**
+### <img width="16" height="16" alt="stellar_charm" src="https://github.com/user-attachments/assets/be97b123-9017-49e0-9659-c8360ef21243" /> **Stellar Charm**
 
 Cooldown: 5
 
