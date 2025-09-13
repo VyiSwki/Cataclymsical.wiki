@@ -6,3 +6,7 @@ Terror System adds a new challenge to Minecraft. Killing Elemental mobs, has a c
 Terror can also be used to Buff Weapons and other items. Using Trinkets like the Terror Eye can decrease Terror chance by half. Other Trinkets like Phantasma Ring and Necklace give better buff when the player has more Terror 
 
 <img width="365" height="401" alt="image" src="https://github.com/user-attachments/assets/18be70a0-e047-495d-82e4-17a0c959e3c3" />
+
+There are ways to Give the player Terror and also remove Terror.
+
+<img width="254" height="96" alt="image" src="https://github.com/user-attachments/assets/8b40a7e5-fb9c-4c79-a1be-4c4e3ba1d1e4" />
