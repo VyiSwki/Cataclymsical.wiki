@@ -61,7 +61,7 @@
 
 <img width="16" height="16" alt="chiseled_flare_stone" src="https://github.com/user-attachments/assets/6227be11-9cd4-4607-93e3-7cd1527f456b" /> [Sun Ritual Arena](https://github.com/VyiSwki/Cataclymsical/wiki/Sun-Ritual-Arena)
 
-Terror Crypt
+<img width="16" height="16" alt="terrorite_tiles" src="https://github.com/user-attachments/assets/c26ebb56-0d0b-423d-b21d-e64b8d1adc76" /> [Terror Crypt](https://github.com/VyiSwki/Cataclymsical/wiki/Terror-Crypt)
 
 <img width="16" height="16" alt="stone_andesite_smooth" src="https://github.com/user-attachments/assets/80a9d3a2-0aa1-4a84-81ec-8b06f04d80ea" /> [Vault Outpost](https://github.com/VyiSwki/Cataclymsical/wiki/Vault-Outpost)
 
