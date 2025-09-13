@@ -1,10 +1,10 @@
 Flawless Weapons can only be obtained by flawlessly killing any Cataclysmical boss by no-hitting.
 
-What counts as a Flawless Kill? Note: Flawless weapons are suppose to be Extremely hard to obtain.
+### **What counts as a Flawless Kill?** _Note: Flawless weapons are suppose to be Extremely hard to obtain._
 
-Being hurt by other mobs doesnt count
+`Being hurt by other mobs doesnt count`
 
-Projectiles wont count
+`Projectiles wont count`
 
-Shields do count
+`Shields do count`
 
