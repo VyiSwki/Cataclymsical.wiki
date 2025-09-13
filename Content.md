@@ -20,6 +20,8 @@
 
 [Miscellaneous Weapons](https://github.com/VyiSwki/Cataclymsical/wiki/Miscellaneous-Weapons)
 
+Boss Weapons
+
 # _**Useful Materials**_
 
 ![floret_element](https://github.com/user-attachments/assets/fe53b8ab-d84c-44d3-bf64-4fd36254bf94) [Floret Element](https://github.com/Swkiee/Cataclymsical/wiki/Floret-Element)
