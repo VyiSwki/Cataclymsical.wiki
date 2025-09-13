@@ -8,7 +8,7 @@
 
 <img width="16" height="16" alt="image" src="https://github.com/user-attachments/assets/cbbe3cfe-036a-4513-ada9-aa291d1647fd" /> [Phantasma Stabilizer](https://github.com/VyiSwki/Cataclymsical/wiki/Phantasma-Stabilizer)
 
-Solar Tesla Coil
+<img width="16" height="16" alt="image" src="https://github.com/user-attachments/assets/de05b156-3b5b-4cf5-af2d-c022e72223d9" /> Solar Tesla Coil
 
 # _**Unique Items**_
 
