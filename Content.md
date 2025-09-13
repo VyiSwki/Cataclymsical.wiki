@@ -42,6 +42,17 @@
 
 ![gneiss_golem_egg](https://github.com/user-attachments/assets/0c90e627-e602-4300-bcd6-47195d002173) [Gneiss Golem](https://github.com/Swkiee/Cataclymsical/wiki/Gneiss-Golem)
 
+Plasma
+
+Plasma Hive
+
+Skeleton Paladin
+
+solarium
+
+solar Tesla
+
+
 # _**Bosses**_
 
 ![verdant_sentinel_egg](https://github.com/user-attachments/assets/49deff3f-8a5f-4b14-ba80-fb68237522f1) [Verdant Sentinel](https://github.com/Swkiee/Cataclymsical/wiki/Verdant-Sentinel)
