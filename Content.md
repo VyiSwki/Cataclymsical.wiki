@@ -63,7 +63,7 @@
 
 Terror Crypt
 
-Vault Outpost
+[Vault Outpost](https://github.com/VyiSwki/Cataclymsical/wiki/Vault-Outpost)
 
 # _**World Generation**_
 
