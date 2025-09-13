@@ -37,6 +37,12 @@ Damage: 7
 
 Crit Damage: +3
 
+<img width="21" height="21" alt="image" src="https://github.com/user-attachments/assets/26e4393b-b02b-4eac-b8e1-dcc932518993" /> **Phantasma Greatsword**
+
+Damage: 2
+
+Description: +2 damage for each stage of Terror
+
 
 
 
