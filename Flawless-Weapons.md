@@ -15,11 +15,15 @@ Flawless Weapons can only be obtained by flawlessly killing any Cataclysmical bo
 
 Damage: +12
 
-Description: Summons a Verdant Sentinal fist
+Flawless Kill: Verdant Sentinel
+
+Description: Summons a Verdant Sentinel fist
 
 ### <img width="64" height="64" alt="image" src="https://github.com/user-attachments/assets/264b88c1-ad30-4b51-bdc2-b21ad4d28e8f" /> **Divine Scythe Of Heaven**
 
-Damage: +12
+Damage: +25
+
+Flawless Kill: Eternal Seal
 
 Description: Summons a 3 Phantom Scythes and Summons a Sun Totem hat burns every mob in a 16x16 area
 
