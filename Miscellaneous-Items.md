@@ -36,7 +36,7 @@ Obtainability: Crafting Table or New world
 
 Description: Shows Terror Stages
 
-### <img width="16" height="31" alt="image" src="https://github.com/user-attachments/assets/6bbbf35a-6f46-46a2-a04a-da2c88931bb6" /> **Terror Guide**
+### <img width="16" height="16" alt="image" src="https://github.com/user-attachments/assets/ed0c8fdb-8612-4684-89bd-e73d108f4a85" /> **Terror Guide**
 
 Obtainability: Crafting Table or New world
 
