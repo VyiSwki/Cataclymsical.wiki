@@ -10,3 +10,11 @@ Terror can also be used to Buff Weapons and other items. Using Trinkets like the
 There are ways to Give the player Terror and also remove Terror. Use a Phantasma Stabilizer to remove Terror
 
 <img width="254" height="96" alt="image" src="https://github.com/user-attachments/assets/8b40a7e5-fb9c-4c79-a1be-4c4e3ba1d1e4" />
+
+Having Terror above 5 will summon a mini boss. The Cosmic Terror
+
+Drop Phantasma Nucleus 
+
+<img width="335" height="572" alt="cosmic_terror" src="https://github.com/user-attachments/assets/69fc3a5f-e6cb-4fd0-8083-c39d6734f7c8" />
+
+
