@@ -1,4 +1,4 @@
-Plasmas can be found in Soul Sand Valleys.
+Plasmas can be found in Soul Sand Valleys and change at the player similar to vex
 
 Has a chance to drop Ectoplasm
 
