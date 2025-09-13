@@ -20,7 +20,7 @@
 
 [Miscellaneous Weapons](https://github.com/VyiSwki/Cataclymsical/wiki/Miscellaneous-Weapons)
 
-Boss Weapons
+<img width="24" height="24" alt="verdant_blade" src="https://github.com/user-attachments/assets/fa4a3bb5-786c-4010-9f08-d974f27beeef" /> [Boss Weapons](https://github.com/VyiSwki/Cataclymsical/wiki/Boss-Weapons)
 
 # _**Useful Materials**_
 
