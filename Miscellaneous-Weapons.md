@@ -16,24 +16,24 @@ Projectile Damage: +20
 
 ### <img width="32" height="32" alt="image" src="https://github.com/user-attachments/assets/6de27465-3305-4027-8fc0-45e7b88a993d" /> **Sunlight**
 
-Projectile Damage: +12
+Damage: +12
 
 Description: Mobs Summon a Sun Orb on death. Breaking the orb will deal Area Damage to all mobs, Right click to summon Moonlight
 
 ### <img width="32" height="32" alt="image" src="https://github.com/user-attachments/assets/218572ac-d979-4088-8b00-8c345818a9d2" /> **Moonlight**
 
-Projectile Damage: +10
+Damage: +10
 
 Description: Hold Crouch to summon a Phantom Blade, Right click to summon Sunlight
 
 ### <img width="32" height="32" alt="image" src="https://github.com/user-attachments/assets/610fe554-a77e-4e8b-9f25-e6c16f3769d5" /> **Stellar Mace**
 
-Projectile Damage: +18
+Damage: +18
 
 Description: Attacking when on cooldown gives Weakness
 
 ### <img width="26" height="26" alt="image" src="https://github.com/user-attachments/assets/f5e567fd-18e0-4fd5-a4e1-552462cc1ec9" /> **Platinum Halberd**
 
-Projectile Damage: +8
+Damage: +8
 
 Description: +4 Attack Damage to Elemental Mobs
