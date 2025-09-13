@@ -7,6 +7,6 @@ Terror can also be used to Buff Weapons and other items. Using Trinkets like the
 
 <img width="365" height="401" alt="image" src="https://github.com/user-attachments/assets/18be70a0-e047-495d-82e4-17a0c959e3c3" />
 
-There are ways to Give the player Terror and also remove Terror.
+There are ways to Give the player Terror and also remove Terror. Use a Phantasma Stabilizer to remove Terror
 
 <img width="254" height="96" alt="image" src="https://github.com/user-attachments/assets/8b40a7e5-fb9c-4c79-a1be-4c4e3ba1d1e4" />
