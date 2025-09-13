@@ -2,6 +2,8 @@ _Requires Novity API to work._
 
 Trinkets are useful accessories the player can use like in Terraria, each accessory does something different.
 
+<img width="362" height="215" alt="image" src="https://github.com/user-attachments/assets/0ce13827-9ea9-4fbe-95d8-18bef20b34d8" />
+
 
 ### <img width="16" height="16" alt="stellar_ring" src="https://github.com/user-attachments/assets/61e9e833-e90b-409d-ad19-52ab6cef0ed2" /> **Stellar Ring**
 
