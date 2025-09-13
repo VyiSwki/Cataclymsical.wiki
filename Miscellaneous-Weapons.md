@@ -1,6 +1,6 @@
 Miscellaneous Weapons that dont have a specific category.
 
-###<img width="16" height="16" alt="image" src="https://github.com/user-attachments/assets/c2c1a94c-7467-4b6f-befa-b4ec5f4b554c" /> **Ray Gun**
+### <img width="16" height="16" alt="image" src="https://github.com/user-attachments/assets/c2c1a94c-7467-4b6f-befa-b4ec5f4b554c" /> **Ray Gun**
 
 Projectile Damage: +10
 
