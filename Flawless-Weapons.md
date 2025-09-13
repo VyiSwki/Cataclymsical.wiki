@@ -11,7 +11,7 @@ Flawless Weapons can only be obtained by flawlessly killing any Cataclysmical bo
 `No-hitting`
 
 
-### **Verdant Greatsword**
+### <img width="28" height="28" alt="image" src="https://github.com/user-attachments/assets/91a0efba-7f13-473a-929f-12f4ca7d5b5f" /> **Verdant Greatsword**
 
 Damage: +12
 
