@@ -8,6 +8,8 @@
 
 <img width="16" height="16" alt="image" src="https://github.com/user-attachments/assets/cbbe3cfe-036a-4513-ada9-aa291d1647fd" /> [Phantasma Stabilizer](https://github.com/VyiSwki/Cataclymsical/wiki/Phantasma-Stabilizer)
 
+Solar Tesla Coil
+
 # _**Unique Items**_
 
 ![Elemental Weapons](https://github.com/user-attachments/assets/f9bc3f1d-8e80-4b4b-bacc-3361c09aa947) [Elemental Weapons](https://github.com/Swkiee/Cataclymsical/wiki/Elemental-Weapons)
