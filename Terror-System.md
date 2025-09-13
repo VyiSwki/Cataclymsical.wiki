@@ -1,3 +1,8 @@
 Terror System adds a new challenge to Minecraft. Killing Elemental mobs, has a chance to give the player Terror. Terror is a debuff that stacks based of how much the player has. The player takes +1 damage from all mobs for each Terror stage.
 
+![terror_guide](https://github.com/user-attachments/assets/f61310e0-9001-4f71-ac98-86eebbc6fa62)
+
+
 Terror can also be used to Buff Weapons and other items. Using Trinkets like the Terror Eye can decrease Terror chance by half. Other Trinkets like Phantasma Ring and Necklace give better buff when the player has more Terror 
+
+<img width="365" height="401" alt="image" src="https://github.com/user-attachments/assets/18be70a0-e047-495d-82e4-17a0c959e3c3" />
