@@ -1,7 +1,7 @@
 Greatswords are Similar to normal swords but have extra damage and have Crit Damage but cost more material to craft. Every Swing has a chance to deal +2 Crit Damage
 
 
-<img width="21" height="21" alt="wooden_greatsword" src="https://github.com/user-attachments/assets/fb185b60-4e63-4e7c-b2f0-fd48206b2dc7" /> **Wooden Greatsword**
+<img width="21" height="21" alt="wooden_greatsword" src="https://github.com/user-attachments/assets/fb185b60-4e63-4e7c-b2f0-fd48206b2dc7" /> ****Wooden Greatsword****
 
 Damage: 5
 
