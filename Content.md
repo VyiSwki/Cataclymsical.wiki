@@ -48,7 +48,7 @@
 
 <img width="16" height="16" alt="skeleton_paladin_egg" src="https://github.com/user-attachments/assets/3a8341de-0635-4070-ae8a-ce1512d64fa7" /> [Skeleton Paladin](https://github.com/VyiSwki/Cataclymsical/wiki/Skeleton-Paladin)
 
-Solarium
+<img width="16" height="16" alt="solarium_egg" src="https://github.com/user-attachments/assets/51dda6fb-0ef7-4979-a743-571573dc13eb" /> [Solarium](https://github.com/VyiSwki/Cataclymsical/wiki/Solarium)
 
 Solar Tesla
 
