@@ -31,6 +31,12 @@ Damage: +9
 
 Crit Damage: +2 
 
+<img width="21" height="21" alt="platinum_greatsword" src="https://github.com/user-attachments/assets/709f9a9b-1738-460d-9138-9819dc13ba81" /> **Platinum Greatsword**
+
+Damage: +6
+
+Description: +4 Damage to Elemental mobs
+
 ### <img width="24" height="24" alt="image" src="https://github.com/user-attachments/assets/c3418959-75ba-47cf-b0b0-647d5899de55" /> **Stellar Greatsword**
 
 Damage: +7
