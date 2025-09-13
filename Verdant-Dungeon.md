@@ -6,14 +6,12 @@ Verdant Dungeon is for mid-late game with a new Boss, the [Verdant Sentinel](htt
 
 <img width="844" height="441" alt="image" src="https://github.com/user-attachments/assets/f941ae1c-73a5-4e9a-933e-be845cbde81b" />
 
-Some rooms have large vaults that can only be opened with Verdant Keys. These vaults have chests with Better loot and even a Master Verdant Key
+Some rooms have vaults that can only be opened with Verdant Keys. These vaults great loot with new weapons and even a Master Verdant Key
 
-![image](https://github.com/user-attachments/assets/16589da3-a83d-45e5-8cf6-69d66e11df0d)
+<img width="822" height="459" alt="image" src="https://github.com/user-attachments/assets/93464d11-a3c2-4e70-96b7-65724c551660" />
 
+In every Verdant Dungeon there is a Door in the middle of the dungeon. Use a Master Verdant Key to open it.
 
-In every Verdant Dungeon there is a Door in the middle of the dungeon. Use the Master Verdant Key to open it.
-
-![image](https://github.com/user-attachments/assets/b52267e8-25f6-4e9d-bc49-38a588f54a24)
-
+<img width="836" height="439" alt="image" src="https://github.com/user-attachments/assets/4e783b67-ff54-46ec-8d99-56d086fc6374" />
 
 ![Minecraft 4_3_2025 2_48_08 AM](https://github.com/user-attachments/assets/5e7d0d0c-17df-4d87-8aaa-cd686f4b4c0b)
