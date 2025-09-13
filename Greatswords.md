@@ -43,7 +43,11 @@ Damage: 2
 
 Description: +2 damage for each stage of Terror
 
+### <img width="32" height="32" alt="exodius_greatsword" src="https://github.com/user-attachments/assets/7fddad11-b8fc-43b2-9728-be5e39922b3f" /> **Exodius Greatsword**
 
+Damage: 2
+
+Description: Summons 3 Elements in each direction. Each Element does something different. 
 
 
 
