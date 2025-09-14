@@ -37,3 +37,9 @@ Description: Attacking when on cooldown gives Weakness
 Damage: +8
 
 Description: +4 Attack Damage to Elemental Mobs
+
+### <img width="34" height="34" alt="image" src="https://github.com/user-attachments/assets/5e22643a-33f1-4a03-b6fd-387329f2d263" /> **BoneBreaker**
+
+Damage: +9
+
+Description: Deals slowness and weakness
