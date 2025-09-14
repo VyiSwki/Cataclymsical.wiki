@@ -55,6 +55,12 @@ Damage: +15
 
 Description: Summons 3 Elements in each direction. Each Element does something different. 
 
+### <img width="32" height="32" alt="image" src="https://github.com/user-attachments/assets/62feb96b-6b88-4bf8-997c-1a774931c7c0" /> **Nebulous Greatsword**
+
+Damage: +15
+
+Description: Fill up the Nebulous Meter by killing mobs. When the Meter is full, Right-click to gain Regeneration and +20 Damage for 15 seconds then resets
+
 
 
 
